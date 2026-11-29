@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balloon Fanatic Sydney | Balloon Stacks, Helium, Bouquets & Events</title>
+<meta name="description" content="Hand-built balloon stacks, helium balloons, balloon bouquets and event styling in Sydney. Enquire for a quote by Instagram or email.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#6f060d; --sky:#96a6c5; --butter:#f7edc4; --rose:#ebdfd5;
+    --ink:#2b1a1b; --white:#fffdf8;
+    --serif:"Adogare","Cormorant Garamond",Georgia,serif;
+    --sans:"Montserrat",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--white);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+  h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:.005em}
+  h2{font-size:clamp(38px,5.5vw,64px)}
+  h3{font-size:30px;font-weight:400}
+  em{font-style:italic}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;transition:background .2s,color .2s}
+  .btn svg{width:16px;height:16px}
+  .btn-solid{background:var(--butter);color:var(--red);border-color:var(--butter)}
+  .btn-solid:hover{background:var(--white)}
+  .btn-line{color:var(--butter)}
+  .btn-line:hover{background:var(--butter);color:var(--red)}
+  .btn-red{background:var(--red);color:var(--butter);border-color:var(--red)}
+  .btn-red:hover{background:#520409}
+  .btn-red-line{color:var(--red)}
+  .btn-red-line:hover{background:var(--red);color:var(--butter)}
+
+  /* Header */
+  header{background:var(--red);color:var(--butter);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(247,237,196,.15)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px}
+  .brand img{height:70px;width:auto}
+  .links{display:flex;gap:28px;list-style:none;padding:0}
+  .links a{text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;opacity:.9}
+  .links a:hover{opacity:1;color:var(--sky)}
+  .nav .btn{padding:12px 18px}
+  .menu-btn{display:none;background:none;border:0;color:var(--butter);cursor:pointer;padding:8px}
+  .menu-btn svg{width:28px;height:28px}
+
+  /* Hero */
+  .hero{background:var(--red);color:var(--butter)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding:72px 24px 96px}
+  .hero h1{color:var(--sky);font-size:clamp(46px,7vw,92px);margin:22px 0 26px}
+  .hero h1 em{color:var(--butter)}
+  .hero p.lead{max-width:470px;font-size:17px;opacity:.92;margin-bottom:36px}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .hero-img::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--sky);z-index:0}
+  .hero-img img{position:relative;z-index:1}
+
+  /* Intro strip */
+  .strip{background:var(--butter);color:var(--red);padding:30px 0}
+  .strip ul{display:flex;justify-content:space-around;flex-wrap:wrap;gap:18px 40px;list-style:none;padding:0;text-align:center}
+  .strip strong{display:block;font-family:var(--serif);font-size:40px;font-weight:400;line-height:1}
+
+  /* Services */
+  section{padding:110px 0}
+  .intro{max-width:640px;margin-bottom:64px}
+  .intro .label{color:var(--red)}
+  .intro h2{color:var(--red);margin:16px 0 18px}
+  .service{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center;padding:56px 0;border-top:1px solid #e6d9cc}
+  .service:nth-of-type(even) .text{order:2}
+  .service .text .label{color:var(--sky)}
+  .service h3{color:var(--red);font-size:clamp(34px,4vw,48px);font-weight:300;margin:12px 0 16px}
+  .service p{margin-bottom:26px;max-width:430px}
+  .service ul{padding-left:18px;margin:-8px 0 28px;font-size:14px}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--rose)}
+  .gallery.two{grid-template-columns:repeat(2,1fr)}
+
+  /* Events band */
+  .events{background:var(--rose)}
+  .events .intro{margin-bottom:48px}
+  .event-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:10px}
+  .event-grid img{width:100%;height:100%;object-fit:cover}
+  .event-grid .tall{grid-row:span 2}
+  .event-grid .wide{grid-column:span 2}
+  .events .cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:44px}
+  .events .cta p{max-width:520px}
+
+  /* How it works */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s}
+  .step{border-top:1px solid var(--red);padding-top:22px}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:44px;color:var(--sky);display:block;line-height:1;margin-bottom:14px}
+  .step h3{color:var(--red);font-size:26px;margin-bottom:8px}
+
+  /* Boss Mums */
+  .boss{background:var(--sky);color:var(--ink)}
+  .boss-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
+  .boss-img{background:var(--butter);padding:14px}
+  .boss-img img{width:100%;height:auto}
+  .boss .label{color:var(--red)}
+  .boss h2{color:var(--red);margin:16px 0 22px}
+  .boss p{max-width:520px;margin-bottom:18px}
+  .boss ul{list-style:none;padding:0;margin:26px 0 34px;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;max-width:540px}
+  .boss li{padding-left:22px;position:relative;font-size:14px;font-weight:500}
+  .boss li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--red);transform:rotate(45deg)}
+
+  /* Contact */
+  .contact{background:var(--red);color:var(--butter);text-align:center}
+  .contact h2{color:var(--sky);margin:18px auto 20px;max-width:760px}
+  .contact p{max-width:560px;margin:0 auto 38px;opacity:.92}
+  .contact .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+  .contact .note{font-size:13px;margin-top:30px;opacity:.75}
+  footer{background:#520409;color:var(--butter);font-size:12px;letter-spacing:.08em}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:26px 24px}
+  footer a{text-decoration:none}
+
+  /* Phone and tablet */
+  @media (max-width:900px){
+    .links,.nav .btn{display:none}
+    .menu-btn{display:block}
+    header.open .links{display:flex;flex-direction:column;position:absolute;top:84px;left:0;right:0;background:var(--red);padding:12px 24px 26px;gap:18px;border-bottom:1px solid rgba(247,237,196,.2)}
+    .hero-grid,.service,.boss-grid{grid-template-columns:1fr;gap:40px}
+    .hero-grid{padding:44px 24px 72px}
+    .hero-img{margin:0 14px 0 14px}
+    .service:nth-of-type(even) .text{order:0}
+    .event-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+    .steps{grid-template-columns:1fr;gap:28px}
+    section{padding:76px 0}
+    .boss-img{max-width:420px}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px}
+    .hero-grid{padding:36px 16px 64px}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .gallery img:nth-child(3){display:none}
+    .boss ul{grid-template-columns:1fr}
+    .btn{width:100%;justify-content:center}
+    .brand img{height:58px}
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Balloon Fanatic Sydney home"><img src="images/logo.png" alt="Balloon Fanatic Sydney logo"></a>
+    <ul class="links">
+      <li><a href="#stacks">Stacks</a></li>
+      <li><a href="#helium">Helium</a></li>
+      <li><a href="#bouquets">Bouquets</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#boss-mums">Learn with me</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-line" href="#contact">Enquire</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('top').classList.toggle('open')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="label">Balloon styling · Sydney</span>
+        <h1>Balloons that make the <em>moment.</em></h1>
+        <p class="lead">Hand-built balloon stacks, helium balloons, bouquets and event backdrops for birthdays, engagements and every celebration in between.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="https://ig.me/m/balloonfanaticsydney" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+            Message on Instagram</a>
+          <a class="btn btn-line" href="mailto:balloonfanaticsydney@gmail.com?subject=Balloon%20enquiry">Email me</a>
+        </div>
+      </div>
+      <div class="hero-img"><img src="images/hero-gold-arch.jpg" alt="Gold, white and champagne balloon arch with a cake stand at a 50th wedding anniversary"></div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <ul class="wrap">
+      <li><strong>6+</strong><span class="label">Years of balloon styling</span></li>
+      <li><strong>300+</strong><span class="label">Students taught</span></li>
+      <li><strong>100%</strong><span class="label">Hand-built in Sydney</span></li>
+    </ul>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="intro">
+        <span class="label">What I make</span>
+        <h2>Made by hand, styled to your <em>party.</em></h2>
+        <p>Every piece is designed around your colours, theme and celebration. Tell me your date and idea, and I'll send you a quote.</p>
+      </div>
+
+      <article class="service" id="stacks">
+        <div class="text">
+          <span class="label">01 · Balloon stacks</span>
+          <h3>Balloon <em>Stacks</em></h3>
+          <p>My signature: big number and character stacks on a full balloon base, finished with bows, stars and personal touches. A showpiece for the party table or entrance.</p>
+          <a class="btn btn-red" href="#contact">Enquire for a quote</a>
+        </div>
+        <div class="gallery">
+          <img src="images/stack-rose-gold-30.jpg" alt="Rose gold and nude number 30 balloon stack" loading="lazy">
+          <img src="images/stack-pink-bow.jpg" alt="Pink number 6 balloon stack with a bow" loading="lazy">
+          <img src="images/stack-sage-2.jpg" alt="Sage green number 2 balloon stack" loading="lazy">
+        </div>
+      </article>
+
+      <article class="service" id="helium">
+        <div class="text">
+          <span class="label">02 · Helium balloons</span>
+          <h3>Helium <em>Balloons</em></h3>
+          <p>Personalised bubble balloons, helium bunches and floating numbers that bring a room to life, styled to match your colours.</p>
+          <a class="btn btn-red" href="#contact">Enquire for a quote</a>
+        </div>
+        <div class="gallery two">
+          <img src="images/helium-bubble-blue.jpg" alt="Personalised clear bubble balloon with blue helium balloons" loading="lazy">
+          <img src="images/helium-gold-90.jpg" alt="Gold number 90 with black, white and gold helium balloons" loading="lazy">
+        </div>
+      </article>
+
+      <article class="service" id="bouquets">
+        <div class="text">
+          <span class="label">03 · Balloon bouquets</span>
+          <h3>Balloon <em>Bouquets</em></h3>
+          <p>Balloon flowers that never wilt. Tulip bouquets tied with a balloon bow make a beautiful gift for birthdays, Mother's Day or just because.</p>
+          <a class="btn btn-red" href="#contact">Enquire for a quote</a>
+        </div>
+        <div class="gallery two">
+          <img src="images/bouquet-tulip.jpg" alt="Peach and pink balloon tulip bouquet with a pink bow" loading="lazy">
+          <img src="images/bouquet-tulip-tree.jpg" alt="Colourful balloon tulip bouquet outdoors by a tree" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="events" id="events">
+    <div class="wrap">
+      <div class="intro">
+        <span class="label">04 · Events</span>
+        <h2>Backdrops, arches &amp; <em>installations.</em></h2>
+        <p>From first birthdays to engagements, bat mitzvahs and even yacht parties: full balloon backdrops, garlands and arches designed around your theme.</p>
+      </div>
+      <div class="event-grid">
+        <img class="tall" src="images/event-gold-white-arch.jpg" alt="White and gold balloon garland around a 60th birthday backdrop" loading="lazy">
+        <img class="wide" src="images/event-tropical-flamingo.jpg" alt="Tropical pink and teal balloon backdrop with flamingo" loading="lazy">
+        <img class="tall" src="images/event-first-birthday.jpg" alt="Soft blue first birthday balloon backdrop with flowers" loading="lazy">
+        <img src="images/event-fairytale-castle.jpg" alt="Fairytale castle balloon backdrop outdoors" loading="lazy">
+        <img src="images/event-neutral-arch.jpg" alt="Neutral sage and beige balloon garland in a party room" loading="lazy">
+        <img class="wide" src="images/event-yacht.jpg" alt="Red balloon decorations on a yacht" loading="lazy">
+        <img class="wide" src="images/event-silver.jpg" alt="Silver chrome balloon backdrop with tinsel curtain" loading="lazy">
+      </div>
+      <div class="cta">
+        <a class="btn btn-red" href="#contact">Enquire for a quote</a>
+        <p>Send me your date, venue, theme and colours, and I'll come back to you with ideas and a quote.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="intro">
+        <span class="label">How to book</span>
+        <h2>Three simple <em>steps.</em></h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Send your idea</h3><p>Message me on Instagram or email with your date, event, theme and colours. Inspiration photos are welcome.</p></div>
+        <div class="step"><h3>Get your quote</h3><p>I'll suggest the best setup for your space and budget and send you a quote.</p></div>
+        <div class="step"><h3>Celebrate</h3><p>Once you're booked, I hand-build everything for your day. You just enjoy the party.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="boss" id="boss-mums">
+    <div class="wrap boss-grid">
+      <div class="boss-img"><img src="images/maricel.jpg" alt="Maricel with her houndstooth 43 balloon numbers on dark red balloon stacks" loading="lazy"></div>
+      <div>
+        <span class="label">Learn with me</span>
+        <h2>Balloon Boss <em>Mums</em></h2>
+        <p>I'm Maricel, a nurse and mum who turned a love of balloons into a business. I've taught more than 300 students, and now I'm sharing everything I know.</p>
+        <p>Balloon Boss Mums is my online community for mums who want to build a balloon business on their days off.</p>
+        <ul>
+          <li>Step-by-step video lessons</li>
+          <li>Stacks, bouquets &amp; helium</li>
+          <li>Garlands, backdrops &amp; mosaics</li>
+          <li>Pricing &amp; getting booked</li>
+          <li>Live calls with me</li>
+          <li>A community of balloon mums</li>
+        </ul>
+        <a class="btn btn-red" href="https://balloonbossmums.subscribepage.io" target="_blank" rel="noopener">Join Balloon Boss Mums</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="label">Enquiries</span>
+      <h2>Let's plan your <em>celebration.</em></h2>
+      <p>Tell me your date, event, theme and colours, and I'll send you a quote. Instagram is the quickest way to reach me.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="https://ig.me/m/balloonfanaticsydney" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+          Message on Instagram</a>
+        <a class="btn btn-line" href="mailto:balloonfanaticsydney@gmail.com?subject=Balloon%20enquiry&amp;body=Hi%20Maricel%2C%0A%0ADate%3A%20%0AEvent%3A%20%0ASuburb%2Fvenue%3A%20%0ATheme%20and%20colours%3A%20%0AWhat%20I'd%20love%20(stack%2C%20helium%2C%20bouquet%2C%20backdrop)%3A%20%0A%0AThank%20you!">Email me</a>
+      </div>
+      <p class="note">@balloonfanaticsydney · balloonfanaticsydney@gmail.com · Sydney, Australia</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Balloon Fanatic Sydney</span>
+    <a href="https://www.instagram.com/balloonfanaticsydney/" target="_blank" rel="noopener">Instagram · @balloonfanaticsydney</a>
+  </div>
+</footer>
+
+</body>
+</html>
