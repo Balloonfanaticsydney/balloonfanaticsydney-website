@@ -33,9 +33,10 @@
   .orn i{width:9px;height:9px;background:var(--red);outline:1px solid var(--butter);outline-offset:1px;transform:rotate(45deg)}
   .center{justify-content:center;text-align:center;margin-left:auto;margin-right:auto}
 
-  /* Arch-topped photo frames */
-  .arch{border-radius:999px 999px 0 0;overflow:hidden;background:var(--rose)}
-  .arch img{width:100%;height:100%;object-fit:cover}
+  /* Layered photo frames: butter block peeking out behind each photo */
+  .arch{--off:14px;--block:var(--butter);position:relative;margin:0 var(--off) var(--off) 0}
+  .arch::before{content:"";position:absolute;inset:var(--off) calc(var(--off) * -1) calc(var(--off) * -1) var(--off);background:var(--block);border:1px solid var(--red)}
+  .arch img{position:relative;width:100%;height:100%;object-fit:cover}
 
   /* Buttons */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;transition:background .25s,color .25s}
@@ -67,8 +68,8 @@
   .hero p.lead{max-width:520px;margin:0 auto 38px;font-size:16px;opacity:.9}
   .hero .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
   .hero-trio{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:28px;align-items:end;margin-top:76px;padding:0 32px;max-width:1100px;margin-left:auto;margin-right:auto}
-  .hero-trio .arch{aspect-ratio:3/4.2;border:1px solid rgba(247,237,196,.35);padding:10px;background:transparent}
-  .hero-trio .arch img{border-radius:999px 999px 0 0}
+  .hero-trio .arch{aspect-ratio:3/4.2}
+  .hero-trio .arch::before{border-color:var(--butter)}
   .hero-trio .mid{aspect-ratio:3/4.4}
   .hero-band{height:70px;background:var(--paper);margin-top:-70px;position:relative;z-index:-1}
 
@@ -101,10 +102,10 @@
   .split p{max-width:420px;margin-bottom:34px}
   .split .photos{display:grid;gap:18px;padding:60px 4vw;align-items:center;align-content:center}
   .helium{background:var(--rose)}
-  .helium .photos{grid-template-columns:1fr 1fr 1fr;background:var(--butter)}
-  .helium .photos .arch{aspect-ratio:3/4.6}
+  .helium .photos{grid-template-columns:1fr 1fr 1fr;gap:26px;background:var(--red)}
+  .helium .photos .arch{aspect-ratio:3/4.6;--off:10px}
   .bouquets .photos{background:var(--sky);grid-template-columns:1fr;justify-items:center}
-  .bouquets .photos .arch{width:min(380px,100%);aspect-ratio:3/4.2;border:10px solid var(--paper)}
+  .bouquets .photos .arch{width:min(380px,90%);aspect-ratio:3/4.2}
   .bouquets .panel{background:var(--paper)}
 
   /* Events (a few) */
@@ -115,8 +116,9 @@
   /* Boss Mums */
   .boss{background:var(--red);color:var(--butter)}
   .boss-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}
-  .boss-img{padding:12px;border:1px solid rgba(247,237,196,.4)}
-  .boss-img img{width:100%;border-radius:999px 999px 0 0}
+  .boss-img{--off:16px;position:relative;margin:0 var(--off) var(--off) 0}
+  .boss-img::before{content:"";position:absolute;inset:var(--off) calc(var(--off) * -1) calc(var(--off) * -1) var(--off);background:var(--sky);border:1px solid var(--butter)}
+  .boss-img img{position:relative;width:100%}
   .boss .orn{color:var(--sky);margin-bottom:22px}
   .boss h2{color:var(--sky);margin-bottom:24px}
   .boss h2 em{color:var(--butter)}
@@ -168,7 +170,9 @@
     header.open .links{top:80px;padding:14px 16px 26px}
     .hero{padding-top:48px}
     .hero-trio{gap:10px;margin-top:52px;padding:0 16px}
-    .hero-trio .arch{padding:5px}
+    .arch{--off:7px}
+    .helium .photos .arch{--off:6px}
+    .helium .photos{gap:14px}
     .btn{width:100%}
     .strip{padding:48px 0 8px}
     .strip strong{font-size:36px}
