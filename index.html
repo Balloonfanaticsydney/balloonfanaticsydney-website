@@ -1,368 +1,459 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Balloon Fanatic Sydney | Luxury Balloon Stacks, Helium & Bouquets</title>
-<meta name="description" content="Hand-built luxury balloon stacks, helium balloons and balloon bouquets in Sydney. Enquire for a quote by Instagram or email.">
-<link rel="icon" href="images/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Balloon Fanatic Sydney | Luxury balloons, made by hand in Sydney</title>
+<meta name="description" content="Hand-made number stacks, helium balloons, balloon tulip bouquets and selected events for Sydney families. Delivered anywhere in Sydney, any time of day. Send me your date for a quote.">
+<meta property="og:title" content="Balloon Fanatic Sydney">
+<meta property="og:description" content="Luxury balloons, made by hand in Sydney. Send me your date.">
+<meta property="og:image" content="images/gold-crown-12.jpg">
+<meta name="theme-color" content="#6F060D">
+<link rel="icon" href="logo/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="logo/icon-180.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Balloon Fanatic Sydney","description":"Hand-made luxury balloon number stacks, helium balloons, balloon bouquets and selected events in Sydney.","email":"balloonfanaticsydney@gmail.com","areaServed":"Sydney, Australia","address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"},"image":"images/gold-crown-12.jpg","sameAs":["https://www.instagram.com/balloonfanaticsydney/"]}</script>
 <style>
-  :root{
-    --red:#6f060d; --red-deep:#520409; --sky:#96a6c5; --butter:#f7edc4; --rose:#ebdfd5;
-    --ink:#2b1a1b; --paper:#fffcf5;
-    --serif:"Adogare","Cormorant Garamond",Georgia,serif;
-    --sans:"Montserrat",system-ui,sans-serif;
-  }
-  *{box-sizing:border-box;margin:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.8}
-  img{display:block;max-width:100%}
-  a{color:inherit}
-  .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
-  .label{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;font-weight:600}
-  h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05}
-  h2{font-size:clamp(40px,5.6vw,68px)}
-  em{font-style:italic}
+:root{--red:#6F060D;--butter:#F7EDC4;--sky:#96A6C5;--ink:#2B0D10;--m:clamp(20px,3vw,40px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--butter);font:400 16px/1.6 'Jost',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,.pn,.door b{font-family:'Bodoni Moda',serif;font-weight:400;margin:0;letter-spacing:-0.005em}
+p{margin:0}
+.cap{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+.disc{display:inline-block;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:5px}
 
-  /* Diamond ornament, from the logo */
-  .orn{display:flex;align-items:center;gap:14px;color:currentColor}
-  .orn::before,.orn::after{content:"";height:1px;width:46px;background:currentColor;opacity:.6}
-  .orn i{width:9px;height:9px;background:var(--red);outline:1px solid var(--butter);outline-offset:1px;transform:rotate(45deg)}
-  .center{justify-content:center;text-align:center;margin-left:auto;margin-right:auto}
+a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
 
-  /* Layered photo frames: butter block peeking out behind each photo */
-  .arch{--off:14px;--block:var(--butter);position:relative;margin:0 var(--off) var(--off) 0}
-  .arch::before{content:"";position:absolute;inset:var(--off) calc(var(--off) * -1) calc(var(--off) * -1) var(--off);background:var(--block);border:1px solid var(--red)}
-  .arch img{position:relative;width:100%;height:100%;object-fit:cover}
+/* header: menu left, logo centre, menu right */
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:96px;padding:0 var(--m)}
+header nav{display:flex;gap:28px}
+header nav.r{justify-content:flex-end}
+header .logo img{width:260px;height:auto}
 
-  /* Buttons */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;transition:background .25s,color .25s}
-  .btn svg{width:15px;height:15px}
-  .btn-butter{background:var(--butter);color:var(--red);border-color:var(--butter)}
-  .btn-butter:hover{background:var(--paper)}
-  .btn-ghost{color:var(--butter)}
-  .btn-ghost:hover{background:var(--butter);color:var(--red)}
-  .btn-red{background:var(--red);color:var(--butter);border-color:var(--red)}
-  .btn-red:hover{background:var(--red-deep)}
-  .link{font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--red);text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:6px}
+/* two doors */
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.door{display:block;position:relative}
+.door img{width:100%;height:calc(100svh - 96px - 150px);min-height:520px;max-height:940px;object-fit:cover}
+.door .label{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 16px 30px;text-align:center}
+.door b{font-size:clamp(34px,3.2vw,48px);line-height:1}
+.door.a img{object-position:50% 35%}
+.door.b img{object-position:50% 75%}
+.door.b .label{border-left:1px solid var(--butter)}
 
-  /* Header */
-  header{background:var(--red);color:var(--butter);position:sticky;top:0;z-index:10}
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:92px}
-  .brand img{height:76px;width:auto}
-  .links{display:flex;gap:34px;list-style:none;padding:0}
-  .links a{text-decoration:none;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:500}
-  .links a:hover{color:var(--sky)}
-  .nav .btn{padding:13px 20px}
-  .menu-btn{display:none;background:none;border:0;color:var(--butter);cursor:pointer;padding:8px}
-  .menu-btn svg{width:28px;height:28px}
+/* italic line on butter */
+.line{background:var(--butter);color:var(--red);text-align:center;padding:28px var(--m)}
+.line p{font:italic 400 clamp(32px,2.6vw,40px)/1.2 'Bodoni Moda',serif}
 
-  /* Hero */
-  .hero{background:var(--red);color:var(--butter);padding:70px 0 0;overflow:hidden}
-  .hero-text{text-align:center;max-width:820px;margin:0 auto}
-  .hero h1{color:var(--sky);font-size:clamp(50px,8vw,104px);margin:26px 0 24px;letter-spacing:-.01em}
-  .hero h1 em{color:var(--butter)}
-  .hero p.lead{max-width:520px;margin:0 auto 38px;font-size:16px;opacity:.9}
-  .hero .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
-  .hero-trio{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:28px;align-items:end;margin-top:76px;padding:0 32px;max-width:1100px;margin-left:auto;margin-right:auto}
-  .hero-trio .arch{aspect-ratio:3/4.2}
-  .hero-trio .arch::before{border-color:var(--butter)}
-  .hero-trio .mid{aspect-ratio:3/4.4}
-  .hero-band{height:70px;background:var(--paper);margin-top:-70px;position:relative;z-index:-1}
+/* celebrations */
+.sec{padding:clamp(100px,11vw,170px) var(--m)}
+.head{text-align:center;max-width:760px;margin:0 auto clamp(56px,6vw,88px)}
+.head h2{font-size:clamp(40px,4.2vw,64px);line-height:1.05;margin-top:22px}
+.head p{margin:22px auto 0;max-width:34em}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--m)}
+.piece{display:flex;flex-direction:column;align-items:center;text-align:center}
+.piece img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pn{font-size:34px;font-weight:500;margin-top:24px;line-height:1}
+.piece .cap{margin-top:10px}
+.center{text-align:center;margin-top:clamp(56px,6vw,80px)}
 
-  /* Promise strip */
-  .strip{padding:64px 0 24px}
-  .strip ul{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;padding:0;text-align:center}
-  .strip li{padding:6px 20px;border-left:1px solid #e3d5c5}
-  .strip li:first-child{border-left:0}
-  .strip strong{display:block;font-family:var(--serif);font-size:48px;font-weight:300;color:var(--red);line-height:1.1}
-  .strip .label{color:var(--red);opacity:.75}
+/* events: big photo + words */
+.events{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;background:var(--ink)}
+.events img{width:100%;height:100%;min-height:720px;object-fit:cover}
+.events .w{padding:var(--m) clamp(32px,5vw,96px)}
+.events h2{font-size:clamp(40px,4.2vw,64px);line-height:1.05;margin:22px 0}
+.events p{max-width:28em;margin-bottom:36px}
 
-  section{padding:120px 0}
-  .head{max-width:640px;margin:0 auto 70px;text-align:center}
-  .head .orn{color:var(--sky);margin-bottom:22px}
-  .head h2{color:var(--red);margin-bottom:18px}
+/* Balloon Boss Mums on butter */
+.bbm{background:var(--butter);color:var(--red);display:grid;grid-template-columns:1fr 1.3fr;align-items:center}
+.bbm .w{padding:var(--m) clamp(32px,5vw,96px)}
+.bbm h2{font-size:clamp(40px,4.2vw,64px);line-height:1.05;margin:22px 0}
+.bbm p{color:var(--ink);max-width:28em}
+.bbm .facts{display:flex;gap:44px;margin:32px 0 36px}
+.bbm .facts b{display:block;font:400 40px/1 'Bodoni Moda',serif}
+.bbm .facts span{font-size:13px;color:var(--ink)}
+.bbm img{width:100%;height:100%;min-height:760px;object-fit:cover;object-position:50% 30%}
 
-  /* Signature stacks */
-  .stack-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
-  .stack-grid figure{margin:0}
-  .stack-grid .arch{aspect-ratio:3/4.3}
-  .stack-grid figcaption{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--red);text-align:center;margin-top:14px}
-  .stack-grid figure:nth-child(even){transform:translateY(46px)}
-  .after-grid{text-align:center;margin-top:110px}
+/* quote */
+.quote{text-align:center}
+.quote p.q{font:400 clamp(32px,3.2vw,50px)/1.2 'Bodoni Moda',serif;max-width:18em;margin:24px auto}
 
-  /* Helium + bouquets: split panels */
-  .split{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
-  .split .panel{display:flex;flex-direction:column;justify-content:center;padding:90px 8vw}
-  .split .panel .orn{color:var(--sky);margin-bottom:22px}
-  .split h2{color:var(--red);margin-bottom:20px}
-  .split p{max-width:420px;margin-bottom:34px}
-  .split .photos{display:grid;gap:18px;padding:60px 4vw;align-items:center;align-content:center}
-  .helium{background:var(--rose)}
-  .helium .photos{grid-template-columns:1fr 1fr 1fr;gap:26px;background:var(--red)}
-  .helium .photos .arch{aspect-ratio:3/4.6;--off:10px}
-  .bouquets .photos{background:var(--sky);grid-template-columns:1fr;justify-items:center}
-  .bouquets .photos .arch{width:min(380px,90%);aspect-ratio:3/4.2}
-  .bouquets .panel{background:var(--paper)}
+/* contact */
+.contact{border-top:1px solid var(--butter);text-align:center}
+.contact h2{font-size:clamp(48px,6vw,96px);line-height:1;margin-top:22px}
+.contact p{max-width:30em;margin:26px auto 0}
+.contact .links{display:flex;justify-content:center;flex-wrap:wrap;gap:16px 40px;margin-top:40px}
+footer{display:flex;flex-direction:column;align-items:center;gap:28px;padding:0 var(--m) 48px}
+footer img{width:130px;height:auto}
+footer .cap{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px}
 
-  /* Events (a few) */
-  .events{background:var(--paper)}
-  .event-row{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-  .event-row .arch{aspect-ratio:3/4}
+@media (max-width:900px){
+  header{grid-template-columns:1fr auto;height:76px}
+  header nav.l{display:none}
+  header .logo{order:-1}
+  header .logo img{width:220px}
+  header nav.r a:not(.enq){display:none}
+  .doors{grid-template-columns:1fr}
+  .door img{height:auto;min-height:0;aspect-ratio:4/5}
+  .door.b .label{border-left:0;border-top:1px solid var(--butter)}
+  .row{grid-template-columns:1fr;gap:56px}
+  .events,.bbm{grid-template-columns:1fr}
+  .events img,.bbm img{min-height:0;aspect-ratio:4/5}
+  .events .w,.bbm .w{padding:56px var(--m) 72px}
+  .bbm img{order:-1}
+}
 
-  /* Boss Mums */
-  .boss{background:var(--red);color:var(--butter)}
-  .boss-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}
-  .boss-img{--off:16px;position:relative;margin:0 var(--off) var(--off) 0}
-  .boss-img::before{content:"";position:absolute;inset:var(--off) calc(var(--off) * -1) calc(var(--off) * -1) var(--off);background:var(--sky);border:1px solid var(--butter)}
-  .boss-img img{position:relative;width:100%}
-  .boss .orn{color:var(--sky);margin-bottom:22px}
-  .boss h2{color:var(--sky);margin-bottom:24px}
-  .boss h2 em{color:var(--butter)}
-  .boss p{max-width:520px;margin-bottom:16px;opacity:.92}
-  .boss ul{list-style:none;padding:0;margin:28px 0 38px;display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;max-width:540px}
-  .boss li{padding-left:22px;position:relative;font-size:13.5px}
-  .boss li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--butter);transform:rotate(45deg)}
+.velvet{text-align:center;padding:clamp(80px,9vw,140px) var(--m) clamp(64px,7vw,104px)}
+.velvet h1{font-size:clamp(56px,8vw,128px);line-height:.95;margin:28px 0 40px}
+.velvet h1 em{font-style:italic;color:var(--sky)}
+.trip{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:var(--m);padding:0 var(--m);align-items:end}
+.trip img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.trip img.mid{aspect-ratio:4/5}
+.line{background:var(--red);color:var(--butter);margin-top:clamp(80px,9vw,140px)}
+.events{background:var(--red)}
+@media (max-width:900px){.trip{grid-template-columns:1fr 1fr}.trip img.mid{grid-column:1/-1;order:-1}}
 
-  /* Reviews */
-  .reviews{background:var(--rose)}
-  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-  .quotes blockquote{margin:0;background:var(--paper);padding:44px 34px 36px;border-top:3px solid var(--sky);display:flex;flex-direction:column;justify-content:space-between}
-  .quotes p{font-family:var(--serif);font-size:22px;line-height:1.4;font-style:italic;color:var(--ink);margin-bottom:26px}
-  .quotes cite{font-style:normal;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--red)}
-  @media (max-width:960px){.quotes{grid-template-columns:1fr}}
+.doors{grid-template-columns:1fr 1fr;gap:var(--m);padding:0 var(--m)}
+.door img{height:min(78svh,820px);min-height:480px}
+.door.b .label{border-left:0}
+.line{background:transparent;color:var(--butter);margin-top:0;border-top:1px solid rgba(0,0,0,0)}
+.events{background:var(--red)}
+.bbm{background:var(--red);color:var(--butter)}
+.bbm p,.bbm .facts span{color:var(--butter)}
+.contact{background:var(--butter);color:var(--red);border-top:0}
+footer{background:var(--butter);color:var(--red);padding-top:8px}
 
-  /* Contact */
-  .contact{background:var(--butter);text-align:center}
-  .contact .orn{color:var(--red);margin-bottom:24px}
-  .contact h2{color:var(--red);max-width:760px;margin:0 auto 20px}
-  .contact p{max-width:540px;margin:0 auto 40px}
-  .contact .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
-  .contact .btn-ghost{color:var(--red)}
-  .contact .btn-ghost:hover{background:var(--red);color:var(--butter)}
-  .contact .note{font-size:12.5px;margin-top:34px;color:var(--red);opacity:.8}
-  footer{background:var(--red-deep);color:var(--butter);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:28px 32px}
-  footer a{text-decoration:none}
+@media (max-width:900px){.doors{grid-template-columns:1fr;gap:48px}.door img{height:auto;min-height:0;aspect-ratio:4/5}}
 
-  /* Tablet */
-  @media (max-width:960px){
-    .links,.nav .btn{display:none}
-    .menu-btn{display:block}
-    header.open .links{display:flex;flex-direction:column;position:absolute;top:92px;left:0;right:0;background:var(--red);padding:14px 32px 28px;gap:20px}
-    .stack-grid{grid-template-columns:repeat(2,1fr)}
-    .split{grid-template-columns:1fr}
-    .split .panel{padding:76px 32px}
-    .bouquets .photos{order:2}
-    .event-row{grid-template-columns:repeat(3,1fr);gap:12px}
-    .boss-grid{grid-template-columns:1fr;gap:50px}
-    .boss-img{max-width:420px}
-    section{padding:90px 0}
-  }
-  /* Phone */
-  @media (max-width:560px){
-    .wrap{padding:0 16px}
-    .nav{height:80px}
-    .brand img{height:64px}
-    header.open .links{top:80px;padding:14px 16px 26px}
-    .hero{padding-top:48px}
-    .hero-trio{gap:10px;margin-top:52px;padding:0 16px}
-    .arch{--off:7px}
-    .helium .photos .arch{--off:6px}
-    .helium .photos{gap:14px}
-    .btn{width:100%}
-    .strip{padding:48px 0 8px}
-    .strip strong{font-size:36px}
-    .strip li{padding:4px 6px}
-    .strip .label{font-size:9px;letter-spacing:.18em}
-    .stack-grid{gap:14px}
-    .stack-grid figure:nth-child(even){transform:translateY(30px)}
-    .stack-grid figcaption{font-size:17px}
-    .after-grid{margin-top:70px}
-    .split .panel{padding:64px 16px}
-    .split .photos{padding:44px 16px}
-    .helium .photos{gap:8px}
-    .event-row{grid-template-columns:1fr 1fr;gap:12px}
-    .event-row .arch:last-child{display:none}
-    .boss ul{grid-template-columns:1fr}
-    .head{margin-bottom:50px}
-  }
+/* CLEAN & CRISP */
+:root{--rose:#EBDFD5}
+body{background:var(--butter);color:var(--red)}
+header{border-bottom:1px solid var(--red)}
+.velvet{text-align:left;display:grid;grid-template-columns:3fr 1fr;align-items:end;gap:var(--m);padding:clamp(64px,7vw,112px) var(--m) clamp(48px,5vw,80px)}
+.velvet .cap{grid-column:1/-1}
+.velvet h1{margin:0;color:var(--red)}
+.velvet h1 em{color:var(--red)}
+.velvet .disc{justify-self:end;margin-bottom:14px}
+.door.b .label{border-left:0}
+.stripe{position:relative;height:1px;background:var(--red);margin:clamp(80px,9vw,140px) var(--m) 0}
+.stripe::after{content:'';position:absolute;left:50%;top:50%;width:11px;height:11px;background:var(--red);box-shadow:0 0 0 5px var(--butter);transform:translate(-50%,-50%) rotate(45deg)}
+.head{text-align:left;margin-left:0}
+.head p{margin-left:0}
+.door .label,.piece{align-items:flex-start;text-align:left}.door .label{padding-left:0;padding-right:0}
+.center{text-align:left}
+.events{background:var(--rose);color:var(--red)}
+.events p{color:var(--ink)}
+.bbm{background:var(--red);color:var(--butter)}
+.quote{background:var(--butter);color:var(--red)}
+.contact{background:var(--red);color:var(--butter)}
+footer{background:var(--red);color:var(--butter)}
+@media (max-width:900px){.velvet{grid-template-columns:1fr}.velvet .disc{justify-self:start}}
+h1,h2,blockquote{text-wrap:balance}p{text-wrap:pretty}.velvet h1{margin-left:-.04em}
+
+/* DESIGN LOOP ROUND 2 */
+:root{--m:clamp(20px,5.6vw,80px)}
+.velvet{padding-top:clamp(56px,7vw,104px)}
+.doors{grid-template-columns:1.45fr 1fr}
+.door .label{padding-top:22px}
+.stripe{margin-top:160px}
+#celebrations{padding-top:160px}
+.head{display:grid;grid-template-columns:1.2fr 1fr;gap:var(--m);align-items:start;max-width:none;margin:0 0 clamp(56px,6vw,88px)}
+.head h2{margin-top:0}
+.head .side p{margin:6px 0 28px;max-width:30em}
+.piece .cap{margin-top:22px}
+.pn{margin-top:10px}
+.events{align-items:start}
+.events img{min-height:0;height:auto;aspect-ratio:5/4}
+.events .w{padding-top:clamp(56px,8vw,160px)}
+.events h2{margin-top:0}
+.bbm img{object-position:50% 0}
+.bbm .w .disc{margin-top:32px}
+header nav{align-items:center}
+.contact{text-align:left}
+.contact p{margin-left:0}
+.contact .links{justify-content:flex-start}
+header .enq{background:var(--red);color:var(--butter);padding:11px 16px 10px;margin-right:-4px}
+@media (max-width:900px){
+  .velvet h1{font-size:46px}
+  .doors{grid-template-columns:1fr}
+  .stripe{margin-top:96px}
+  #celebrations{padding-top:96px}
+  .head{grid-template-columns:1fr;gap:20px}
+  .row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 calc(-1 * var(--m));padding:0 var(--m)}
+  .piece{flex:0 0 78%;scroll-snap-align:start}
+  .events img{aspect-ratio:5/4}
+  .events .w{padding-top:48px}
+}
+
+/* ROUND 3: whole photos, never cut (Maricel 19/12/2026) */
+html{background:var(--red)}
+.door img,.piece img,.bbm img{height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain}
+.doors{align-items:start;grid-template-columns:761fr 879fr}
+.row{grid-template-columns:1050fr 1050fr 1060fr}
+.head{grid-template-columns:repeat(3,minmax(0,1fr))}
+.head h2{grid-column:1/3}
+.head .side{grid-column:3}
+.events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--m);padding:clamp(96px,9vw,140px) var(--m);align-items:start}
+.events h2{grid-column:1/3;margin:0;font-size:clamp(40px,4.2vw,64px);line-height:1.05}
+.events .side{grid-column:3}
+.events .side p{margin:6px 0 28px}
+.bbm{align-items:center}
+.bbm .w{padding:72px var(--m)}
+.bbm img{width:100%}
+.contact{padding-bottom:96px}
+footer{align-items:flex-start;padding:0 var(--m) 56px}
+footer .cap{justify-content:flex-start}
+@media (max-width:900px){
+  .row{display:grid;grid-template-columns:1fr;gap:48px;margin:0;padding:0;overflow:visible}
+  .piece{flex:none}
+  .head,.events{grid-template-columns:1fr;gap:20px}
+  .head h2,.head .side,.events h2,.events .side{grid-column:1}
+  .events{padding:72px var(--m)}
+  .bbm .w{padding:56px var(--m) 72px}
+}
+@media (max-width:900px){.doors,.row{grid-template-columns:1fr}}
+.events .ev{grid-column:1;grid-row:1/3;width:100%;height:auto}
+.events{grid-template-columns:1fr 1fr;row-gap:28px}
+.events h2{grid-column:2;grid-row:1;align-self:end}
+.events .side{grid-column:2;grid-row:2}
+@media (max-width:900px){.events{grid-template-columns:1fr}.events .ev,.events h2,.events .side{grid-column:1;grid-row:auto}}
+.row{grid-template-columns:repeat(3,minmax(0,1fr))}
+.piece img{aspect-ratio:3/4!important;object-fit:contain}
+.stripe{margin-top:130px}
+.contact h2{font-size:clamp(56px,9vw,136px);line-height:.95}
+.contact p{margin-top:32px}
+@media (max-width:900px){
+  .row{grid-template-columns:1fr}
+  header{grid-template-columns:1fr auto;grid-template-rows:76px auto;height:auto}
+  header nav.l{display:flex;grid-column:1/-1;grid-row:2;gap:22px;padding:4px 0 16px}
+  .bbm img{width:auto;margin:0 var(--m)}
+}
+.events img.ev{aspect-ratio:auto!important;height:auto!important;min-height:0!important;object-fit:contain}
+.events{grid-template-columns:minmax(0,480px) 1fr;column-gap:96px;align-items:center}
+.events h2{align-self:end}
+.events .side{align-self:start}
+.contact h2{font-size:clamp(52px,7.8vw,112px)}
+@media (max-width:900px){
+  .events{grid-template-columns:1fr}
+  .bbm img{width:calc(100% - 2 * var(--m))!important;margin:0 var(--m)}
+  .bbm{padding-top:var(--m)}
+  footer .cap{flex-direction:column;gap:6px}
+}
+html,body{overflow-x:clip}
+.quote .more{list-style:none;padding:0;margin:96px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;text-align:left}
+.quote .more li{border-top:1px solid var(--red);padding-top:22px}
+.quote .more p{font:italic 400 22px/1.4 'Bodoni Moda',serif;margin:0 0 16px;max-width:none}
+@media (max-width:900px){.quote .more{grid-template-columns:1fr;gap:32px;margin-top:64px}}
+.bbm .stu{font:italic 400 22px/1.4 'Bodoni Moda',serif;margin-top:28px}.bbm .stu .cap{display:block;font:500 12px/1 Jost,sans-serif;font-style:normal;margin-top:12px}
+.gallery .ghead{margin-bottom:56px}.gallery h2{font:400 clamp(40px,5vw,72px)/1.02 'Bodoni Moda',serif;margin:14px 0 0}
+.gallery .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;align-items:start}
+.gallery .grid.r2{grid-template-columns:1550fr 920fr 750fr;margin-top:24px}
+.gallery .grid img{width:100%;height:auto;display:block}
+.gallery>.disc{display:inline-block;margin-top:40px!important}
+.gallery>.disc{display:inline-block;margin-top:8px}
+.quote .more{row-gap:56px}
+@media (max-width:900px){.gallery .grid,.gallery .grid.r2{grid-template-columns:1fr;gap:20px}.gallery .grid.r2{margin-top:20px}}
+.gallery figure{margin:0}.gallery figcaption{margin-top:12px}
+.gallery .grid+.grid{margin-top:32px}
+.gallery .grid.four{grid-template-columns:repeat(4,1fr)}
+.gallery .ghead.sub{margin:96px 0 40px}.gallery h3{font:400 clamp(30px,3.4vw,48px)/1.08 'Bodoni Moda',serif;margin:14px 0 0}
+.deliver{background:var(--red);color:var(--butter);padding:clamp(56px,7vw,104px) var(--m);margin-top:clamp(56px,7vw,96px)}
+.deliver .big{font:400 clamp(40px,6.4vw,96px)/1.02 'Bodoni Moda',serif;margin:0;max-width:14em;color:var(--butter)}
+.deliver .big em{font-style:italic}
+.deliver .small{margin:28px 0 0;color:var(--butter)}
+@media (max-width:900px){.gallery .grid.four{grid-template-columns:1fr 1fr;gap:16px}.gallery .grid+.grid{margin-top:20px}}
+
+/* showcase additions */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--m);padding:clamp(56px,6vw,88px) var(--m) 0}
+.nums div{border-top:1px solid var(--red);padding-top:22px;display:flex;flex-direction:column;gap:10px}
+.nums b{font:400 clamp(48px,5.4vw,80px)/1 'Bodoni Moda',serif}
+.nums a{border-bottom:1px solid currentColor}
+.moreev{background:var(--rose);color:var(--red);padding:0 var(--m) clamp(96px,9vw,140px)}
+.moreev .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:start}
+.moreev figure,.vids figure{margin:0}.moreev img{width:100%;height:auto}
+.moreev figcaption,.vids figcaption{margin-top:12px}
+.moreev>.disc{margin-top:40px}
+.vids{background:var(--ink);color:var(--butter);padding:clamp(96px,9vw,140px) var(--m)}
+.vids h2{font:400 clamp(40px,5vw,72px)/1.02 'Bodoni Moda',serif;margin:14px 0 56px}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.vgrid video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+.gend{display:flex;flex-wrap:wrap;gap:40px;margin-top:56px}
+@media (max-width:900px){.nums,.moreev .grid,.vgrid{grid-template-columns:1fr 1fr;gap:16px 16px}.nums{row-gap:36px}.gend{gap:24px}}
+.moreev img{aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+
+/* === mock-up: 4 new ideas === */
+/* 1 how it works */
+.how{background:var(--ink);color:var(--butter);padding:clamp(100px,11vw,170px) var(--m)}
+.how .hhead{text-align:center;max-width:40em;margin:0 auto}
+.how h2{font-size:clamp(44px,5vw,80px);line-height:1.02;margin:20px 0}
+.how h2 em{font-style:italic;color:var(--sky)}
+.steps{list-style:none;padding:0;margin:clamp(64px,7vw,104px) 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:32px;position:relative}
+.steps:before{content:"";position:absolute;left:0;right:0;top:9px;border-top:1px solid rgba(247,237,196,.45)}
+.step{position:relative;padding-top:52px}
+.step:before{content:"";position:absolute;top:2px;left:0;width:14px;height:14px;background:var(--sky);transform:rotate(45deg)}
+.step b{display:block;font:400 54px/1 'Bodoni Moda',serif;color:var(--sky)}
+.step h3{font:400 26px/1.15 'Bodoni Moda',serif;margin:18px 0 12px}
+.step p{font-size:15px;opacity:.9}
+.how .go{text-align:center;margin-top:72px}
+@media (max-width:900px){.steps{grid-template-columns:1fr;gap:44px;padding-left:40px}.steps:before{left:6px;right:auto;top:0;bottom:0;border-top:0;border-left:1px solid rgba(247,237,196,.45)}.step{padding-top:0}.step:before{left:-40px;top:16px}}
+/* 3 meet maricel */
+.meet{background:var(--rose);color:var(--red);display:grid;grid-template-columns:1fr 1.1fr;align-items:center}
+.meet img{width:100%;height:auto}
+.meet .w{padding:var(--m) clamp(32px,5vw,96px)}
+.meet h2{font-size:clamp(44px,4.6vw,72px);line-height:1.02;margin:20px 0 28px}
+.meet h2 em{font-style:italic}
+.meet p{color:var(--ink);max-width:30em;margin-bottom:18px;font-size:17px}
+.meet .sig{font:italic 400 34px/1 'Bodoni Moda',serif;color:var(--red);margin:28px 0 0}
+@media (max-width:900px){.meet{grid-template-columns:1fr}.meet .w{padding:56px var(--m) 72px}}
+.bbm.slim{display:block;text-align:center;padding:clamp(80px,8vw,120px) var(--m)}
+.bbm.slim .w{padding:0;max-width:44em;margin:0 auto}
+.bbm.slim p{margin:0 auto}
+.bbm.slim .stu{margin:28px auto 32px}
+/* 4 review cards */
+.quote .more{gap:24px;row-gap:24px}
+.quote .more li{border-top:0;background:var(--rose);padding:40px 34px 34px;position:relative}
+.quote .more li:before{content:"\201C";position:absolute;top:6px;left:26px;font:400 84px/1 'Bodoni Moda',serif;color:var(--sky)}
+.quote .more p{font-size:24px;line-height:1.35;margin:36px 0 22px;color:var(--ink)}
+.quote .more .cap{color:var(--red)}
+/* 2 fade in */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-
-<header id="top">
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Balloon Fanatic Sydney home"><img src="images/logo.png" alt="Balloon Fanatic Sydney logo"></a>
-    <ul class="links">
-      <li><a href="#stacks">Stacks</a></li>
-      <li><a href="#helium">Helium</a></li>
-      <li><a href="#bouquets">Bouquets</a></li>
-      <li><a href="#events">Events</a></li>
-      <li><a href="#boss-mums">Learn with me</a></li>
-    </ul>
-    <a class="btn btn-ghost" href="#contact">Enquire</a>
-    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('top').classList.toggle('open')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
-    </button>
-  </div>
+<body id="top">
+<header>
+  <nav class="l" aria-label="Main"><a class="cap" href="#celebrations">Celebrations</a><a class="cap" href="#events">Events</a><a class="cap" href="portfolio.html">Portfolio</a><a class="cap" href="#boss-mums">Learn</a></nav>
+  <a class="logo" href="#top" aria-label="Balloon Fanatic Sydney home"><img src="logo/secondary.svg" alt="Balloon Fanatic Sydney"></a>
+  <nav class="r" aria-label="Contact"><a class="cap" href="https://www.instagram.com/balloonfanaticsydney/">Instagram</a><a class="cap enq" href="#contact">Enquire</a></nav>
 </header>
 
+<section class="velvet">
+  <h1>Luxury balloons,<br><em>made by hand.</em></h1>
+  <a class="disc" href="#contact">Send me your date ↳</a>
+</section>
+<div class="doors">
+  <a class="door a" href="#celebrations"><img src="images/gold-crown-12.jpg" alt="Gold number 12 stack with crowns, on burgundy and cream balloons" fetchpriority="high"><span class="label"><span class="cap">Stacks, bouquets &amp; helium</span><b>Celebrations</b><span class="disc">Discover</span></span></a>
+  <a class="door b" href="#events"><img src="images/heritage-staircase.jpg" alt="White balloon garlands up a heritage staircase"><span class="label"><span class="cap">Garlands &amp; backdrops</span><b>Events</b><span class="disc">Discover</span></span></a>
+</div>
+
 <main>
-  <div class="hero">
-    <div class="wrap hero-text">
-      <div class="orn center"><i></i></div>
-      <h1>Balloon stacks, <em>beautifully made.</em></h1>
-      <p class="lead">Hand-built luxury balloon stacks, helium balloons and bouquets for Sydney's sweetest celebrations.</p>
-      <div class="actions">
-        <a class="btn btn-butter" href="https://ig.me/m/balloonfanaticsydney" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
-          Message on Instagram</a>
-        <a class="btn btn-ghost" href="#contact">Enquire for a quote</a>
-      </div>
-    </div>
-    <div class="hero-trio">
-      <div class="arch"><img src="images/stack-cream-15.jpg" alt="Cream and sage number 15 balloon stack with satin bows"></div>
-      <div class="arch mid"><img src="images/stack-gold-12.jpg" alt="Gold number 12 balloon stack on a chocolate and nude balloon base"></div>
-      <div class="arch"><img src="images/stack-rose-gold-30.jpg" alt="Rose gold and nude number 30 balloon stack"></div>
-    </div>
+<section class="deliver" aria-label="Delivery">
+  <p class="big">Delivered anywhere in Sydney, <em>any time.</em></p>
+  <p class="small cap">Early morning, late at night, just tell me when.</p>
+</section>
+<section class="nums" aria-label="About my work">
+  <div><b>6+</b><span class="cap">years making balloons</span></div>
+  <div><b>300+</b><span class="cap">students taught</span></div>
+  <div><b>1,300+</b><span class="cap">posts of my work</span></div>
+  <div><b>33</b><span class="cap">pieces in my <a href="portfolio.html">portfolio</a></span></div>
+</section>
+<div class="stripe" aria-hidden="true"></div>
+
+<section class="sec" id="celebrations">
+  <div class="head"><h2>In your colours, one balloon at a time.</h2><div class="side"><p>Number stacks, helium and balloon bouquets for birthdays, babies and big milestones. Delivered anywhere in Sydney, at any time of day, or ready for pick-up.</p><a class="disc" href="#contact">Enquire for a quote ↳</a></div></div>
+  <div class="row"><a class="piece" id="stacks" href="#contact"><img src="images/sky-blue-10.jpg" alt="Blue gingham number 10 stacks with sky blue balloons" loading="lazy"><span class="cap">My most requested</span><span class="pn">Number stacks</span></a><a class="piece" id="bouquets" href="#contact"><img src="images/pink-tulips.jpg" alt="Pearl balloon tulip bouquet tied with a bow" loading="lazy"><span class="cap">Tulips that never wilt</span><span class="pn">Bouquets</span></a><a class="piece" id="helium" href="#contact"><img src="images/jewel-bubbles-9.jpg" alt="Jewel bubble balloons with a rose pink number 9" loading="lazy"><span class="cap">Jewel bubbles and numbers</span><span class="pn">Helium</span></a></div>
+</section>
+
+<section class="events" id="events">
+  <img class="ev" src="images/ivory-gold-arch.jpg" alt="Ivory, pearl and gold balloon garland around a cream arch backdrop with a white plinth" loading="lazy">
+  <h2>A few events each year, for Sydney families.</h2>
+  <div class="side">
+    <p>Garlands, arches and backdrops for the days that matter. I take on a small number, so send me your date early.</p>
+    <a class="disc" href="#contact">Send me your date ↳</a>
   </div>
-  <div class="hero-band"></div>
+</section>
+<section class="moreev" aria-label="More events">
+  <div class="grid"><figure><img src="images/work/maddie-bat-mitzvah.jpg" alt="Blush, gold and satin bow balloon garland for a Bat Mitzvah" loading="lazy"><figcaption class="cap">Bat Mitzvah garland</figcaption></figure><figure><img src="images/work/sage-first-birthday.jpg" alt="Sage and cream balloon arch for a first birthday" loading="lazy"><figcaption class="cap">Sage first birthday</figcaption></figure><figure><img src="images/work/disco-backdrop.jpg" alt="Silver disco balloon backdrop with a fringe curtain" loading="lazy"><figcaption class="cap">Silver disco</figcaption></figure><figure><img src="images/work/pink-gold-tower.jpg" alt="Tall balloon tower in hot pink, blush, ivory and gold" loading="lazy"><figcaption class="cap">Pink and gold tower</figcaption></figure></div>
+  <a class="disc" href="portfolio.html">See every event ↳</a>
+</section>
 
-  <div class="strip">
-    <ul class="wrap">
-      <li><strong>6+</strong><span class="label">Years styling</span></li>
-      <li><strong>300+</strong><span class="label">Students taught</span></li>
-      <li><strong>By hand</strong><span class="label">Made in Sydney</span></li>
-    </ul>
+
+<section class="vids" aria-label="Watch it come together">
+  <div class="ghead"><span class="cap">Behind the balloons</span><h2>Watch it come together.</h2></div>
+  <div class="vgrid"><figure><video src="video/bubble-balloon.mp4" poster="video/bubble-balloon.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A personalised bubble balloon"></video><figcaption class="cap">A personalised bubble</figcaption></figure><figure><video src="video/bat-mitzvah-reveal.mp4" poster="video/bat-mitzvah-reveal.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Bat Mitzvah garland"></video><figcaption class="cap">Bat Mitzvah garland</figcaption></figure><figure><video src="video/yacht-reveal.mp4" poster="video/yacht-reveal.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A yacht in red and white"></video><figcaption class="cap">A yacht in red and white</figcaption></figure><figure><video src="video/isla-close-up.mp4" poster="video/isla-close-up.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Every pearl by hand"></video><figcaption class="cap">Every pearl by hand</figcaption></figure></div>
+</section>
+<section class="sec gallery" id="gallery" aria-label="Recent creations">
+  <div class="ghead"><span class="cap">Recent creations</span><h2>A few of my favourite days.</h2></div>
+  <div class="grid"><figure><img src="images/work/rose-gold-50.jpg" alt="Rose gold number 50 with blush and nude balloons" loading="lazy"><figcaption class="cap">Rose gold 50</figcaption></figure><figure><img src="images/unicorn-2-stack.jpg" alt="Pink unicorn number 2 stack with a rainbow and flowers" loading="lazy"><figcaption class="cap">Unicorn stack</figcaption></figure><figure><img src="images/jungle-1-stack.jpg" alt="Jungle number 1 stack with a giraffe, sage and cream balloons" loading="lazy"><figcaption class="cap">Jungle stack</figcaption></figure></div>
+  <div class="grid r2"><figure><img src="images/harbour-garland.jpg" alt="Pink and purple balloon garland and lounge by the Sydney Harbour Bridge" loading="lazy"><figcaption class="cap">By the Harbour Bridge</figcaption></figure><figure><img src="images/disco-silver-backdrop.jpg" alt="Silver disco balloon backdrop with a silver fringe curtain" loading="lazy"><figcaption class="cap">Silver disco backdrop</figcaption></figure><figure><img src="images/helium-sky-blue.jpg" alt="Sky blue helium balloons and a clear bubble balloon tied with navy ribbon" loading="lazy"><figcaption class="cap">Helium and bubble</figcaption></figure></div>
+  <div class="grid"><figure><img src="images/work/lakeside-bouquet.jpg" alt="Bright balloon wildflower bouquet by a lake" loading="lazy"><figcaption class="cap">Wildflower bouquet</figcaption></figure><figure><img src="images/navy-star-bar-mitzvah.jpg" alt="Navy, silver and red star balloon column for a Bar Mitzvah" loading="lazy"><figcaption class="cap">Bar Mitzvah column</figcaption></figure><figure><img src="images/work/ivory-cloud-bouquet.jpg" alt="Ivory balloon cloud bouquet tied with a brown ribbon" loading="lazy"><figcaption class="cap">Ivory cloud bouquet</figcaption></figure></div>
+  <div class="ghead sub"><span class="cap">Character stacks</span><h3>Their favourite characters, made by hand.</h3></div>
+  <div class="grid four"><figure><img src="images/work/spiderman-4.jpg" alt="Spider-Man number 4 stack in red and navy" loading="lazy"><figcaption class="cap">Spider-Man</figcaption></figure><figure><img src="images/ninja-turtles-5-stack.jpg" alt="Ninja Turtles number 5 stack in green" loading="lazy"><figcaption class="cap">Ninja Turtles</figcaption></figure><figure><img src="images/paw-patrol-5-stack.jpg" alt="Paw Patrol number 5 stack in red" loading="lazy"><figcaption class="cap">Paw Patrol</figcaption></figure><figure><img src="images/work/soccer-8.jpg" alt="Soccer number 8 stack in red and white" loading="lazy"><figcaption class="cap">Soccer</figcaption></figure></div>
+  <div class="gend"><a class="disc" href="portfolio.html">See the full portfolio ↳</a><a class="disc" href="https://www.instagram.com/balloonfanaticsydney/">More on Instagram ↳</a></div>
+</section>
+
+<section class="meet" id="about">
+  <img src="images/maricel-43.jpg" alt="Maricel with her houndstooth 43 balloon stacks" loading="lazy">
+  <div class="w">
+    <span class="cap">The hands behind every balloon</span>
+    <h2>Hi, I’m <em>Maricel.</em></h2>
+    <p>I’m a nurse and a mum, and balloons have been my happy place for more than six years.</p>
+    <p>Every number stack, garland and bouquet is made by hand in Sydney, in your colours, for your day. I love the moment a little one sees their balloons for the first time.</p>
+    <p class="sig">Maricel</p>
   </div>
+</section>
 
-  <section id="stacks">
-    <div class="wrap">
-      <div class="head">
-        <div class="orn center"><i></i></div>
-        <h2>Signature <em>stacks</em></h2>
-        <p>My favourite thing to make. Number and character stacks on a full balloon base, finished with bows, chrome and personal touches, all styled to your colours and theme.</p>
-      </div>
-      <div class="stack-grid">
-        <figure><div class="arch"><img src="images/stack-sage-2.jpg" alt="Sage and chrome number 2 balloon stack with helium balloons" loading="lazy"></div><figcaption>Sage &amp; chrome</figcaption></figure>
-        <figure><div class="arch"><img src="images/stack-pink-6.jpg" alt="Pink number 6 balloon stack with a satin bow" loading="lazy"></div><figcaption>Blush &amp; bows</figcaption></figure>
-        <figure><div class="arch"><img src="images/stack-jungle-1.jpg" alt="Olive and nude jungle number 1 balloon stack with a giraffe" loading="lazy"></div><figcaption>Wild one</figcaption></figure>
-        <figure><div class="arch"><img src="images/stack-unicorn-2.jpg" alt="Pink number 2 unicorn and rainbow balloon stack" loading="lazy"></div><figcaption>Unicorn dreams</figcaption></figure>
-        <figure><div class="arch"><img src="images/stack-pastel-5.jpg" alt="Pastel number 5 balloon stack with a unicorn and rainbow" loading="lazy"></div><figcaption>Pastel fairytale</figcaption></figure>
-        <figure><div class="arch"><img src="images/stack-pink-5.jpg" alt="Hot pink number 5 balloon stack with a bow and kitty" loading="lazy"></div><figcaption>Pretty in pink</figcaption></figure>
-        <figure><div class="arch"><img src="images/stack-gold-12.jpg" alt="Gold number 12 balloon stack" loading="lazy"></div><figcaption>Golden birthday</figcaption></figure>
-        <figure><div class="arch"><img src="images/stack-cream-15.jpg" alt="Cream number 15 balloon stack with green bows" loading="lazy"></div><figcaption>Cream &amp; emerald</figcaption></figure>
-      </div>
-      <div class="after-grid"><a class="btn btn-red" href="#contact">Enquire for a quote</a></div>
-    </div>
-  </section>
-
-  <div class="split helium" id="helium">
-    <div class="panel">
-      <div class="orn"><i></i></div>
-      <span class="label" style="color:var(--red)">Helium balloons</span>
-      <h2 style="margin-top:14px">Floating <em>moments</em></h2>
-      <p>Personalised bubble balloons, elegant helium bunches and floating numbers, made to match your stack or stand beautifully on their own.</p>
-      <div><a class="link" href="#contact">Enquire for a quote</a></div>
-    </div>
-    <div class="photos">
-      <div class="arch"><img src="images/helium-bubble-blue.jpg" alt="Personalised clear bubble balloon with blue helium balloons" loading="lazy"></div>
-      <div class="arch"><img src="images/helium-gold-90.jpg" alt="Gold number 90 with black, white and gold helium balloons" loading="lazy"></div>
-      <div class="arch"><img src="images/helium-jungle-1.jpg" alt="Jungle number 1 stack with a helium balloon bunch" loading="lazy"></div>
-    </div>
+<section class="bbm slim" id="boss-mums">
+  <div class="w">
+    <span class="cap">Balloon Boss Mums</span>
+    <h2>A balloon business for your days off.</h2>
+    <p>Balloon Boss Mums is my online course and community, where I teach mums to style balloons by hand and get booked. More than 300 students taught.</p>
+    <p class="stu">“I was nervous to attend, to be honest, but your course gave me the confidence to try something new.” <span class="cap">A student</span></p>
+    <a class="disc" href="https://www.skool.com/balloon-entrepreneurs-5252">Join Balloon Boss Mums on Skool ↳</a>
   </div>
+</section>
 
-  <div class="split bouquets" id="bouquets">
-    <div class="photos">
-      <div class="arch"><img src="images/bouquet-tulip.jpg" alt="Peach and pink balloon tulip bouquet tied with a pink balloon bow" loading="lazy"></div>
-    </div>
-    <div class="panel">
-      <div class="orn"><i></i></div>
-      <span class="label" style="color:var(--red)">Balloon bouquets</span>
-      <h2 style="margin-top:14px">Flowers that <em>never wilt</em></h2>
-      <p>Balloon tulip bouquets tied with a balloon bow. A beautiful gift for birthdays, Mother's Day, new babies or just because.</p>
-      <div><a class="link" href="#contact">Enquire for a quote</a></div>
-    </div>
-  </div>
-
-  <section class="events" id="events">
-    <div class="wrap">
-      <div class="head">
-        <div class="orn center"><i></i></div>
-        <h2>Select <em>events</em></h2>
-        <p>I take on a small number of events each year: elegant arches and backdrops for special celebrations. Ask me about your date.</p>
-      </div>
-      <div class="event-row">
-        <div class="arch"><img src="images/event-gold-arch.jpg" alt="Gold, white and champagne balloon arch with a cake stand" loading="lazy"></div>
-        <div class="arch"><img src="images/event-gold-white-arch.jpg" alt="White and gold balloon garland around a 60th birthday backdrop" loading="lazy"></div>
-        <div class="arch"><img src="images/event-neutral-arch.jpg" alt="Neutral sage and beige balloon garland" loading="lazy"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="boss" id="boss-mums">
-    <div class="wrap boss-grid">
-      <div class="boss-img"><img src="images/maricel.jpg" alt="Maricel with her houndstooth 43 balloon numbers on dark red balloon stacks" loading="lazy"></div>
-      <div>
-        <div class="orn"><i></i></div>
-        <span class="label">Learn with me</span>
-        <h2 style="margin-top:14px">Balloon Boss <em>Mums</em></h2>
-        <p>I'm Maricel, a nurse and mum who turned a love of balloons into a business. I've taught more than 300 students, and now I'm sharing everything I know.</p>
-        <p>Balloon Boss Mums is my online community for mums who want to build a balloon business on their days off.</p>
-        <ul>
-          <li>Step-by-step video lessons</li>
-          <li>Stacks, bouquets &amp; helium</li>
-          <li>Garlands, backdrops &amp; mosaics</li>
-          <li>Pricing &amp; getting booked</li>
-          <li>Live calls with me</li>
-          <li>A community of balloon mums</li>
-        </ul>
-        <a class="btn btn-butter" href="https://balloonbossmums.subscribepage.io" target="_blank" rel="noopener">Join Balloon Boss Mums</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="reviews" id="reviews">
-    <div class="wrap">
-      <div class="head">
-        <div class="orn center"><i></i></div>
-        <h2>Kind <em>words</em></h2>
-        <p>Hundreds of happy reviews from clients and students. Here are a few.</p>
-      </div>
-      <div class="quotes">
-        <blockquote><p>"I have been a stay at home mum and really wanted to try something new that I can do from home… your course gave me the confidence to try something new."</p><cite>Student · Balloon training</cite></blockquote>
-        <blockquote><p>"You were so helpful and explained everything so well without rushing… I have been looking for a course and thank God I found you."</p><cite>Student · Garlands &amp; bouquets</cite></blockquote>
-        <blockquote><p>"The way you explained tying balloons on a garland was very clear, and I appreciated the hands-on practice. Overall, the session was engaging and fun."</p><cite>Student · Balloon arrangements</cite></blockquote>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="orn center"><i></i></div>
-      <h2>Let's create something <em>beautiful.</em></h2>
-      <p>Tell me your date, occasion, theme and colours, and I'll send you a quote. Instagram is the quickest way to reach me.</p>
-      <div class="actions">
-        <a class="btn btn-red" href="https://ig.me/m/balloonfanaticsydney" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
-          Message on Instagram</a>
-        <a class="btn btn-ghost" href="mailto:balloonfanaticsydney@gmail.com?subject=Balloon%20enquiry&amp;body=Hi%20Maricel%2C%0A%0ADate%3A%20%0AOccasion%3A%20%0ASuburb%3A%20%0ATheme%20and%20colours%3A%20%0AWhat%20I'd%20love%20(stack%2C%20helium%2C%20bouquet)%3A%20%0A%0AThank%20you!">Email me</a>
-      </div>
-      <p class="note">@balloonfanaticsydney · balloonfanaticsydney@gmail.com · Sydney, Australia</p>
-    </div>
-  </section>
+<section class="sec quote" aria-label="Kind words">
+  <span class="cap">From Sydney families</span>
+  <p class="q">“Everyone at the party was so impressed. You truly helped make his birthday extra special.”</p>
+  <span class="cap">Mum, fifth birthday</span>
+  <ul class="more">
+    <li><p>“It’s already been a year since we got that amazing balloon bouquet from you. We had the number 4 for at least 9 months!”</p><span class="cap">Returning client, ordering again</span></li>
+    <li><p>“Thank you so much! The balloons and room looked magnificent. Room looked divine!”</p><span class="cap">Bat Mitzvah</span></li>
+    <li><p>“Oh my gosh, I love it! He is going to go crazy.”</p><span class="cap">Mum, second birthday</span></li>
+    <li><p>“My daughter is going to love this!”</p><span class="cap">Mum, Nemo third birthday</span></li>
+    <li><p>“Oh wow! So beautiful!”</p><span class="cap">Mermaid fifth birthday</span></li>
+    <li><p>“Obsessed. Thank you so much, he is going to be so happy.”</p><span class="cap">Mum, seventh birthday</span></li>
+    <li><p>“This is amazing. You are incredible.”</p><span class="cap">Client since 2021</span></li>
+    <li><p>“That looks absolutely amazing, thank you.”</p><span class="cap">Mum, fifth birthday</span></li>
+    <li><p>“Thank you so much for the beautiful balloons! My son loved them.”</p><span class="cap">Mum, third birthday</span></li>
+  </ul>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Balloon Fanatic Sydney</span>
-    <a href="https://www.instagram.com/balloonfanaticsydney/" target="_blank" rel="noopener">Instagram · @balloonfanaticsydney</a>
+<section class="how" id="how">
+  <div class="hhead">
+    <span class="cap">How it works</span>
+    <h2>From your idea to <em>your door.</em></h2>
+    <p>Five easy steps, so you always know what happens next.</p>
   </div>
-</footer>
+  <ol class="steps">
+    <li class="step"><b>01</b><h3>Send me your date</h3><p>Tell me the occasion, your suburb and your colours. A photo you love helps too.</p></li>
+    <li class="step"><b>02</b><h3>Your quote</h3><p>I reply with ideas for your balloons and a clear quote.</p></li>
+    <li class="step"><b>03</b><h3>Lock it in</h3><p>A deposit holds your date, so it’s all yours.</p></li>
+    <li class="step"><b>04</b><h3>Made by hand</h3><p>I style every balloon in your colours, close to your day so they look their best.</p></li>
+    <li class="step"><b>05</b><h3>Delivered and ready</h3><p>Anywhere in Sydney, any time, early morning or late at night. Or pick up.</p></li>
+  </ol>
+  <div class="go"><a class="disc" href="#contact">Send me your date ↳</a></div>
+</section>
 
+<section class="sec contact" id="contact">
+  <h2>Send me your date.</h2>
+  <p>Tell me the occasion, your suburb and your colours, and I’ll send you a quote.</p>
+  <div class="links"><a class="disc" href="https://ig.me/m/balloonfanaticsydney">Message me on Instagram ↳</a><a class="disc" href="mailto:balloonfanaticsydney@gmail.com?subject=Balloon%20enquiry&amp;body=Hi%20Maricel%2C%0A%0ADate%3A%20%0AOccasion%3A%20%0ASuburb%3A%20%0ATheme%20and%20colours%3A%20%0AWhat%20I%E2%80%99d%20love%20(stack%2C%20helium%2C%20bouquet)%3A%20%0ADelivery%20or%20pick-up%3A%20%0A%0AThank%20you!">Email me ↳</a></div>
+</section>
+<footer>
+  <img src="logo/logo-reversed.svg" alt="Balloon Fanatic Sydney" loading="lazy">
+  <div class="cap"><a href="https://www.instagram.com/balloonfanaticsydney/">@balloonfanaticsydney</a><a href="https://www.skool.com/balloon-entrepreneurs-5252">Balloon Boss Mums on Skool</a><span>Sydney, Australia</span><span>© 2026</span></div>
+</footer>
+<script>
+(function(){var els=document.querySelectorAll('main h2, main figure, .nums > div, .step, .quote .more li, .meet img, .meet .w > *, .doors .door, .card, .contact h2, .moreev .grid figure, .vgrid figure');
+if(!('IntersectionObserver' in window)){return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -4% 0px'});
+els.forEach(function(el){el.classList.add('rv');io.observe(el);});})();
+</script>
 </body>
 </html>

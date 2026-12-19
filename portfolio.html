@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Balloon Fanatic Sydney</title>
+<meta name="description" content="Hand-made number stacks, helium balloons, balloon tulip bouquets and selected events for Sydney families. Delivered anywhere in Sydney, any time of day. Send me your date for a quote.">
+<meta property="og:title" content="Balloon Fanatic Sydney">
+<meta property="og:description" content="Luxury balloons, made by hand in Sydney. Send me your date.">
+<meta property="og:image" content="images/gold-crown-12.jpg">
+<meta name="theme-color" content="#6F060D">
+<link rel="icon" href="logo/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="logo/icon-180.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Balloon Fanatic Sydney","description":"Hand-made luxury balloon number stacks, helium balloons, balloon bouquets and selected events in Sydney.","email":"balloonfanaticsydney@gmail.com","areaServed":"Sydney, Australia","address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"},"image":"images/gold-crown-12.jpg","sameAs":["https://www.instagram.com/balloonfanaticsydney/"]}</script>
+<style>
+:root{--red:#6F060D;--butter:#F7EDC4;--sky:#96A6C5;--ink:#2B0D10;--m:clamp(20px,3vw,40px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--butter);font:400 16px/1.6 'Jost',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,.pn,.door b{font-family:'Bodoni Moda',serif;font-weight:400;margin:0;letter-spacing:-0.005em}
+p{margin:0}
+.cap{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+.disc{display:inline-block;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:5px}
+
+a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+
+/* header: menu left, logo centre, menu right */
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:96px;padding:0 var(--m)}
+header nav{display:flex;gap:28px}
+header nav.r{justify-content:flex-end}
+header .logo img{width:260px;height:auto}
+
+/* two doors */
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.door{display:block;position:relative}
+.door img{width:100%;height:calc(100svh - 96px - 150px);min-height:520px;max-height:940px;object-fit:cover}
+.door .label{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 16px 30px;text-align:center}
+.door b{font-size:clamp(34px,3.2vw,48px);line-height:1}
+.door.a img{object-position:50% 35%}
+.door.b img{object-position:50% 75%}
+.door.b .label{border-left:1px solid var(--butter)}
+
+/* italic line on butter */
+.line{background:var(--butter);color:var(--red);text-align:center;padding:28px var(--m)}
+.line p{font:italic 400 clamp(32px,2.6vw,40px)/1.2 'Bodoni Moda',serif}
+
+/* celebrations */
+.sec{padding:clamp(100px,11vw,170px) var(--m)}
+.head{text-align:center;max-width:760px;margin:0 auto clamp(56px,6vw,88px)}
+.head h2{font-size:clamp(40px,4.2vw,64px);line-height:1.05;margin-top:22px}
+.head p{margin:22px auto 0;max-width:34em}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--m)}
+.piece{display:flex;flex-direction:column;align-items:center;text-align:center}
+.piece img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pn{font-size:34px;font-weight:500;margin-top:24px;line-height:1}
+.piece .cap{margin-top:10px}
+.center{text-align:center;margin-top:clamp(56px,6vw,80px)}
+
+/* events: big photo + words */
+.events{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;background:var(--ink)}
+.events img{width:100%;height:100%;min-height:720px;object-fit:cover}
+.events .w{padding:var(--m) clamp(32px,5vw,96px)}
+.events h2{font-size:clamp(40px,4.2vw,64px);line-height:1.05;margin:22px 0}
+.events p{max-width:28em;margin-bottom:36px}
+
+/* Balloon Boss Mums on butter */
+.bbm{background:var(--butter);color:var(--red);display:grid;grid-template-columns:1fr 1.3fr;align-items:center}
+.bbm .w{padding:var(--m) clamp(32px,5vw,96px)}
+.bbm h2{font-size:clamp(40px,4.2vw,64px);line-height:1.05;margin:22px 0}
+.bbm p{color:var(--ink);max-width:28em}
+.bbm .facts{display:flex;gap:44px;margin:32px 0 36px}
+.bbm .facts b{display:block;font:400 40px/1 'Bodoni Moda',serif}
+.bbm .facts span{font-size:13px;color:var(--ink)}
+.bbm img{width:100%;height:100%;min-height:760px;object-fit:cover;object-position:50% 30%}
+
+/* quote */
+.quote{text-align:center}
+.quote p.q{font:400 clamp(32px,3.2vw,50px)/1.2 'Bodoni Moda',serif;max-width:18em;margin:24px auto}
+
+/* contact */
+.contact{border-top:1px solid var(--butter);text-align:center}
+.contact h2{font-size:clamp(48px,6vw,96px);line-height:1;margin-top:22px}
+.contact p{max-width:30em;margin:26px auto 0}
+.contact .links{display:flex;justify-content:center;flex-wrap:wrap;gap:16px 40px;margin-top:40px}
+footer{display:flex;flex-direction:column;align-items:center;gap:28px;padding:0 var(--m) 48px}
+footer img{width:130px;height:auto}
+footer .cap{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px}
+
+@media (max-width:900px){
+  header{grid-template-columns:1fr auto;height:76px}
+  header nav.l{display:none}
+  header .logo{order:-1}
+  header .logo img{width:220px}
+  header nav.r a:not(.enq){display:none}
+  .doors{grid-template-columns:1fr}
+  .door img{height:auto;min-height:0;aspect-ratio:4/5}
+  .door.b .label{border-left:0;border-top:1px solid var(--butter)}
+  .row{grid-template-columns:1fr;gap:56px}
+  .events,.bbm{grid-template-columns:1fr}
+  .events img,.bbm img{min-height:0;aspect-ratio:4/5}
+  .events .w,.bbm .w{padding:56px var(--m) 72px}
+  .bbm img{order:-1}
+}
+
+.velvet{text-align:center;padding:clamp(80px,9vw,140px) var(--m) clamp(64px,7vw,104px)}
+.velvet h1{font-size:clamp(56px,8vw,128px);line-height:.95;margin:28px 0 40px}
+.velvet h1 em{font-style:italic;color:var(--sky)}
+.trip{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:var(--m);padding:0 var(--m);align-items:end}
+.trip img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.trip img.mid{aspect-ratio:4/5}
+.line{background:var(--red);color:var(--butter);margin-top:clamp(80px,9vw,140px)}
+.events{background:var(--red)}
+@media (max-width:900px){.trip{grid-template-columns:1fr 1fr}.trip img.mid{grid-column:1/-1;order:-1}}
+
+.doors{grid-template-columns:1fr 1fr;gap:var(--m);padding:0 var(--m)}
+.door img{height:min(78svh,820px);min-height:480px}
+.door.b .label{border-left:0}
+.line{background:transparent;color:var(--butter);margin-top:0;border-top:1px solid rgba(0,0,0,0)}
+.events{background:var(--red)}
+.bbm{background:var(--red);color:var(--butter)}
+.bbm p,.bbm .facts span{color:var(--butter)}
+.contact{background:var(--butter);color:var(--red);border-top:0}
+footer{background:var(--butter);color:var(--red);padding-top:8px}
+
+@media (max-width:900px){.doors{grid-template-columns:1fr;gap:48px}.door img{height:auto;min-height:0;aspect-ratio:4/5}}
+
+/* CLEAN & CRISP */
+:root{--rose:#EBDFD5}
+body{background:var(--butter);color:var(--red)}
+header{border-bottom:1px solid var(--red)}
+.velvet{text-align:left;display:grid;grid-template-columns:3fr 1fr;align-items:end;gap:var(--m);padding:clamp(64px,7vw,112px) var(--m) clamp(48px,5vw,80px)}
+.velvet .cap{grid-column:1/-1}
+.velvet h1{margin:0;color:var(--red)}
+.velvet h1 em{color:var(--red)}
+.velvet .disc{justify-self:end;margin-bottom:14px}
+.door.b .label{border-left:0}
+.stripe{position:relative;height:1px;background:var(--red);margin:clamp(80px,9vw,140px) var(--m) 0}
+.stripe::after{content:'';position:absolute;left:50%;top:50%;width:11px;height:11px;background:var(--red);box-shadow:0 0 0 5px var(--butter);transform:translate(-50%,-50%) rotate(45deg)}
+.head{text-align:left;margin-left:0}
+.head p{margin-left:0}
+.door .label,.piece{align-items:flex-start;text-align:left}.door .label{padding-left:0;padding-right:0}
+.center{text-align:left}
+.events{background:var(--rose);color:var(--red)}
+.events p{color:var(--ink)}
+.bbm{background:var(--red);color:var(--butter)}
+.quote{background:var(--butter);color:var(--red)}
+.contact{background:var(--red);color:var(--butter)}
+footer{background:var(--red);color:var(--butter)}
+@media (max-width:900px){.velvet{grid-template-columns:1fr}.velvet .disc{justify-self:start}}
+h1,h2,blockquote{text-wrap:balance}p{text-wrap:pretty}.velvet h1{margin-left:-.04em}
+
+/* DESIGN LOOP ROUND 2 */
+:root{--m:clamp(20px,5.6vw,80px)}
+.velvet{padding-top:clamp(56px,7vw,104px)}
+.doors{grid-template-columns:1.45fr 1fr}
+.door .label{padding-top:22px}
+.stripe{margin-top:160px}
+#celebrations{padding-top:160px}
+.head{display:grid;grid-template-columns:1.2fr 1fr;gap:var(--m);align-items:start;max-width:none;margin:0 0 clamp(56px,6vw,88px)}
+.head h2{margin-top:0}
+.head .side p{margin:6px 0 28px;max-width:30em}
+.piece .cap{margin-top:22px}
+.pn{margin-top:10px}
+.events{align-items:start}
+.events img{min-height:0;height:auto;aspect-ratio:5/4}
+.events .w{padding-top:clamp(56px,8vw,160px)}
+.events h2{margin-top:0}
+.bbm img{object-position:50% 0}
+.bbm .w .disc{margin-top:32px}
+header nav{align-items:center}
+.contact{text-align:left}
+.contact p{margin-left:0}
+.contact .links{justify-content:flex-start}
+header .enq{background:var(--red);color:var(--butter);padding:11px 16px 10px;margin-right:-4px}
+@media (max-width:900px){
+  .velvet h1{font-size:46px}
+  .doors{grid-template-columns:1fr}
+  .stripe{margin-top:96px}
+  #celebrations{padding-top:96px}
+  .head{grid-template-columns:1fr;gap:20px}
+  .row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 calc(-1 * var(--m));padding:0 var(--m)}
+  .piece{flex:0 0 78%;scroll-snap-align:start}
+  .events img{aspect-ratio:5/4}
+  .events .w{padding-top:48px}
+}
+
+/* ROUND 3: whole photos, never cut (Maricel 19/12/2026) */
+html{background:var(--red)}
+.door img,.piece img,.bbm img{height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain}
+.doors{align-items:start;grid-template-columns:761fr 879fr}
+.row{grid-template-columns:1050fr 1050fr 1060fr}
+.head{grid-template-columns:repeat(3,minmax(0,1fr))}
+.head h2{grid-column:1/3}
+.head .side{grid-column:3}
+.events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--m);padding:clamp(96px,9vw,140px) var(--m);align-items:start}
+.events h2{grid-column:1/3;margin:0;font-size:clamp(40px,4.2vw,64px);line-height:1.05}
+.events .side{grid-column:3}
+.events .side p{margin:6px 0 28px}
+.bbm{align-items:center}
+.bbm .w{padding:72px var(--m)}
+.bbm img{width:100%}
+.contact{padding-bottom:96px}
+footer{align-items:flex-start;padding:0 var(--m) 56px}
+footer .cap{justify-content:flex-start}
+@media (max-width:900px){
+  .row{display:grid;grid-template-columns:1fr;gap:48px;margin:0;padding:0;overflow:visible}
+  .piece{flex:none}
+  .head,.events{grid-template-columns:1fr;gap:20px}
+  .head h2,.head .side,.events h2,.events .side{grid-column:1}
+  .events{padding:72px var(--m)}
+  .bbm .w{padding:56px var(--m) 72px}
+}
+@media (max-width:900px){.doors,.row{grid-template-columns:1fr}}
+.events .ev{grid-column:1;grid-row:1/3;width:100%;height:auto}
+.events{grid-template-columns:1fr 1fr;row-gap:28px}
+.events h2{grid-column:2;grid-row:1;align-self:end}
+.events .side{grid-column:2;grid-row:2}
+@media (max-width:900px){.events{grid-template-columns:1fr}.events .ev,.events h2,.events .side{grid-column:1;grid-row:auto}}
+.row{grid-template-columns:repeat(3,minmax(0,1fr))}
+.piece img{aspect-ratio:3/4!important;object-fit:contain}
+.stripe{margin-top:130px}
+.contact h2{font-size:clamp(56px,9vw,136px);line-height:.95}
+.contact p{margin-top:32px}
+@media (max-width:900px){
+  .row{grid-template-columns:1fr}
+  header{grid-template-columns:1fr auto;grid-template-rows:76px auto;height:auto}
+  header nav.l{display:flex;grid-column:1/-1;grid-row:2;gap:22px;padding:4px 0 16px}
+  .bbm img{width:auto;margin:0 var(--m)}
+}
+.events img.ev{aspect-ratio:auto!important;height:auto!important;min-height:0!important;object-fit:contain}
+.events{grid-template-columns:minmax(0,480px) 1fr;column-gap:96px;align-items:center}
+.events h2{align-self:end}
+.events .side{align-self:start}
+.contact h2{font-size:clamp(52px,7.8vw,112px)}
+@media (max-width:900px){
+  .events{grid-template-columns:1fr}
+  .bbm img{width:calc(100% - 2 * var(--m))!important;margin:0 var(--m)}
+  .bbm{padding-top:var(--m)}
+  footer .cap{flex-direction:column;gap:6px}
+}
+html,body{overflow-x:clip}
+.quote .more{list-style:none;padding:0;margin:96px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;text-align:left}
+.quote .more li{border-top:1px solid var(--red);padding-top:22px}
+.quote .more p{font:italic 400 22px/1.4 'Bodoni Moda',serif;margin:0 0 16px;max-width:none}
+@media (max-width:900px){.quote .more{grid-template-columns:1fr;gap:32px;margin-top:64px}}
+.bbm .stu{font:italic 400 22px/1.4 'Bodoni Moda',serif;margin-top:28px}.bbm .stu .cap{display:block;font:500 12px/1 Jost,sans-serif;font-style:normal;margin-top:12px}
+.gallery .ghead{margin-bottom:56px}.gallery h2{font:400 clamp(40px,5vw,72px)/1.02 'Bodoni Moda',serif;margin:14px 0 0}
+.gallery .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;align-items:start}
+.gallery .grid.r2{grid-template-columns:1550fr 920fr 750fr;margin-top:24px}
+.gallery .grid img{width:100%;height:auto;display:block}
+.gallery>.disc{display:inline-block;margin-top:40px!important}
+.gallery>.disc{display:inline-block;margin-top:8px}
+.quote .more{row-gap:56px}
+@media (max-width:900px){.gallery .grid,.gallery .grid.r2{grid-template-columns:1fr;gap:20px}.gallery .grid.r2{margin-top:20px}}
+.gallery figure{margin:0}.gallery figcaption{margin-top:12px}
+.gallery .grid+.grid{margin-top:32px}
+.gallery .grid.four{grid-template-columns:repeat(4,1fr)}
+.gallery .ghead.sub{margin:96px 0 40px}.gallery h3{font:400 clamp(30px,3.4vw,48px)/1.08 'Bodoni Moda',serif;margin:14px 0 0}
+.deliver{background:var(--red);color:var(--butter);padding:clamp(56px,7vw,104px) var(--m);margin-top:clamp(56px,7vw,96px)}
+.deliver .big{font:400 clamp(40px,6.4vw,96px)/1.02 'Bodoni Moda',serif;margin:0;max-width:14em;color:var(--butter)}
+.deliver .big em{font-style:italic}
+.deliver .small{margin:28px 0 0;color:var(--butter)}
+@media (max-width:900px){.gallery .grid.four{grid-template-columns:1fr 1fr;gap:16px}.gallery .grid+.grid{margin-top:20px}}
+
+/* portfolio */
+.pf-top{padding:clamp(56px,7vw,104px) var(--m) clamp(40px,5vw,64px);display:grid;grid-template-columns:3fr 2fr;gap:var(--m);align-items:end}
+.pf-top h1{font:400 clamp(52px,8vw,120px)/.98 'Bodoni Moda',serif;margin:18px 0 0}
+.pf-top h1 em{font-style:italic}
+.pf-top p{max-width:30em;color:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;padding:0 var(--m) 48px}
+.tabs button{background:none;border:1px solid var(--red);color:var(--red);padding:12px 18px;cursor:pointer;font-family:inherit}
+.tabs button.on{background:var(--red);color:var(--butter)}
+.wall{columns:4 260px;column-gap:24px;padding:0 var(--m) clamp(96px,10vw,160px)}
+.wall figure{break-inside:avoid;margin:0 0 32px}
+.wall figure[hidden]{display:none}
+.wall .open{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.wall img{width:100%;height:auto;transition:opacity .3s}
+.wall .open:hover img{opacity:.88}
+.wall figcaption{margin-top:12px}
+.lb{position:fixed;inset:0;background:rgba(43,13,16,.96);display:none;align-items:center;justify-content:center;z-index:50;padding:56px 72px}
+.lb.on{display:flex}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px;max-height:100%}
+.lb img{max-width:100%;max-height:calc(100svh - 150px);width:auto;height:auto;object-fit:contain}
+.lb figcaption{color:var(--butter)}
+.lb button{position:absolute;background:none;border:0;color:var(--butter);font:300 44px/1 'Jost',sans-serif;cursor:pointer;padding:12px}
+.lb .x{top:12px;right:18px;font-size:36px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.pf-end{background:var(--red);color:var(--butter);padding:clamp(72px,8vw,120px) var(--m)}
+.pf-end h2{font-size:clamp(40px,5.6vw,84px);line-height:1.02;margin-bottom:28px}
+@media (max-width:900px){.pf-top{grid-template-columns:1fr}.wall{columns:2;column-gap:14px}.wall figure{margin-bottom:22px}.lb{padding:56px 8px}}
+</style>
+</head>
+<body id="top">
+<header>
+  <nav class="l" aria-label="Main"><a class="cap" href="index.html#celebrations">Celebrations</a><a class="cap" href="index.html#events">Events</a><a class="cap" href="index.html#boss-mums">Learn</a></nav>
+  <a class="logo" href="index.html" aria-label="Balloon Fanatic Sydney home"><img src="logo/secondary.svg" alt="Balloon Fanatic Sydney"></a>
+  <nav class="r" aria-label="Contact"><a class="cap" href="https://www.instagram.com/balloonfanaticsydney/">Instagram</a><a class="cap enq" href="index.html#contact">Enquire</a></nav>
+</header>
+<main>
+<section class="pf-top">
+  <div><span class="cap">The portfolio</span><h1>Everything I make, <em>by hand.</em></h1></div>
+  <p>Number stacks, character stacks, bouquets, helium and events, all made by me in Sydney. Tap any photo to see it bigger.</p>
+</section>
+<div class="tabs" role="group" aria-label="Show"><button class="cap on" data-f="all">All</button><button class="cap" data-f="stacks">Number stacks</button><button class="cap" data-f="characters">Character stacks</button><button class="cap" data-f="bouquets">Bouquets</button><button class="cap" data-f="events">Garlands &amp; events</button><button class="cap" data-f="helium">Helium</button></div>
+<div class="wall"><figure data-c="stacks"><button class="open" aria-label="See Houndstooth 43 bigger"><img src="images/work/houndstooth-43.jpg" alt="Houndstooth fabric number 43 on deep red balloons" loading="lazy"></button><figcaption class="cap">Houndstooth 43</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Gold crowns 12 bigger"><img src="images/work/gold-crown-12.jpg" alt="Gold number 12 with crowns on burgundy and cream balloons" loading="lazy"></button><figcaption class="cap">Gold crowns 12</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Sky blue 10s bigger"><img src="images/work/blue-10.jpg" alt="Gingham number 10 stacks with sky blue balloons" loading="lazy"></button><figcaption class="cap">Sky blue 10s</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Houndstooth 34 bigger"><img src="images/work/houndstooth-34.jpg" alt="Houndstooth number 34 on deep red balloons" loading="lazy"></button><figcaption class="cap">Houndstooth 34</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Jungle first birthday bigger"><img src="images/work/jungle-1.jpg" alt="Jungle number 1 stack with a giraffe and sage balloons" loading="lazy"></button><figcaption class="cap">Jungle first birthday</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Rose gold 50 bigger"><img src="images/work/rose-gold-50.jpg" alt="Rose gold number 50 with blush and nude balloons" loading="lazy"></button><figcaption class="cap">Rose gold 50</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Stone 10s bigger"><img src="images/work/stone-10.jpg" alt="Stone grey number 10 stacks" loading="lazy"></button><figcaption class="cap">Stone 10s</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Unicorn 2 bigger"><img src="images/work/unicorn-2.jpg" alt="Pink unicorn number 2 stack with a rainbow" loading="lazy"></button><figcaption class="cap">Unicorn 2</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Sage dinosaur 2 bigger"><img src="images/work/sage-dino-2.jpg" alt="Gold number 2 with a dinosaur and sage balloons" loading="lazy"></button><figcaption class="cap">Sage dinosaur 2</figcaption></figure><figure data-c="stacks"><button class="open" aria-label="See Mint 15 bigger"><img src="images/work/mint-15.jpg" alt="Mint number 15 stack with a heart" loading="lazy"></button><figcaption class="cap">Mint 15</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Spider-Man bigger"><img src="images/work/spiderman-4.jpg" alt="Spider-Man number 4 stack in red and navy" loading="lazy"></button><figcaption class="cap">Spider-Man</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Ninja Turtles bigger"><img src="images/work/ninja-turtles-5.jpg" alt="Ninja Turtles number 5 stack" loading="lazy"></button><figcaption class="cap">Ninja Turtles</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Paw Patrol bigger"><img src="images/work/paw-patrol-5.jpg" alt="Paw Patrol number 5 stack" loading="lazy"></button><figcaption class="cap">Paw Patrol</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Lego and Minions bigger"><img src="images/work/lego-minions.jpg" alt="Bright Lego and Minions balloon stack" loading="lazy"></button><figcaption class="cap">Lego and Minions</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Monster trucks bigger"><img src="images/work/monster-trucks-2.jpg" alt="Monster truck number 2 stack" loading="lazy"></button><figcaption class="cap">Monster trucks</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Race cars bigger"><img src="images/work/race-car-4.jpg" alt="Race car number 4 stack in black and red" loading="lazy"></button><figcaption class="cap">Race cars</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Soccer bigger"><img src="images/work/soccer-8.jpg" alt="Soccer number 8 stack in red and white" loading="lazy"></button><figcaption class="cap">Soccer</figcaption></figure><figure data-c="characters"><button class="open" aria-label="See Mermaid bigger"><img src="images/work/mermaid-5.jpg" alt="Mermaid number 5 stack with a rainbow" loading="lazy"></button><figcaption class="cap">Mermaid</figcaption></figure><figure data-c="bouquets"><button class="open" aria-label="See Ivory cloud bigger"><img src="images/work/ivory-cloud-bouquet.jpg" alt="Ivory balloon cloud bouquet with a brown ribbon" loading="lazy"></button><figcaption class="cap">Ivory cloud</figcaption></figure><figure data-c="bouquets"><button class="open" aria-label="See Wildflowers bigger"><img src="images/work/lakeside-bouquet.jpg" alt="Bright balloon wildflower bouquet by a lake" loading="lazy"></button><figcaption class="cap">Wildflowers</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Lipstick garland bigger"><img src="images/work/lipstick-garland.jpg" alt="Red and pink balloon garland with a giant lipstick and lips" loading="lazy"></button><figcaption class="cap">Lipstick garland</figcaption></figure><figure data-c="events"><button class="open" aria-label="See By the Harbour Bridge bigger"><img src="images/work/harbour-lounge.jpg" alt="Pink and purple balloon garland by the Sydney Harbour Bridge" loading="lazy"></button><figcaption class="cap">By the Harbour Bridge</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Heritage staircase bigger"><img src="images/work/heritage-staircase.jpg" alt="White balloon garlands up a heritage staircase" loading="lazy"></button><figcaption class="cap">Heritage staircase</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Bat Mitzvah column bigger"><img src="images/work/isla-bat-mitzvah.jpg" alt="Pink and pearl balloon column for a Bat Mitzvah" loading="lazy"></button><figcaption class="cap">Bat Mitzvah column</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Bat Mitzvah garland bigger"><img src="images/work/maddie-bat-mitzvah.jpg" alt="Blush, gold and satin bow balloon garland" loading="lazy"></button><figcaption class="cap">Bat Mitzvah garland</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Red and gold tower bigger"><img src="images/work/red-gold-tower.jpg" alt="Red and gold balloon tower" loading="lazy"></button><figcaption class="cap">Red and gold tower</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Silver disco bigger"><img src="images/work/disco-backdrop.jpg" alt="Silver disco balloon backdrop" loading="lazy"></button><figcaption class="cap">Silver disco</figcaption></figure><figure data-c="events"><button class="open" aria-label="See 80th birthday bigger"><img src="images/work/ivory-gold-80th.jpg" alt="Ivory and gold garland for an 80th birthday" loading="lazy"></button><figcaption class="cap">80th birthday</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Sage first birthday bigger"><img src="images/work/sage-first-birthday.jpg" alt="Sage and cream balloon arch for a first birthday" loading="lazy"></button><figcaption class="cap">Sage first birthday</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Daisy backdrop bigger"><img src="images/work/daisy-backdrop.jpg" alt="Yellow and white daisy balloon backdrop" loading="lazy"></button><figcaption class="cap">Daisy backdrop</figcaption></figure><figure data-c="events"><button class="open" aria-label="See Bar Mitzvah stars bigger"><img src="images/work/navy-star-column.jpg" alt="Navy, silver and red star balloon column" loading="lazy"></button><figcaption class="cap">Bar Mitzvah stars</figcaption></figure><figure data-c="helium"><button class="open" aria-label="See Sky blue and bubble bigger"><img src="images/work/helium-sky-blue.jpg" alt="Sky blue helium balloons and a clear bubble balloon" loading="lazy"></button><figcaption class="cap">Sky blue and bubble</figcaption></figure><figure data-c="helium"><button class="open" aria-label="See Jewel bubbles bigger"><img src="images/work/jewel-bubbles-9.jpg" alt="Jewel bubble balloons with a number 9" loading="lazy"></button><figcaption class="cap">Jewel bubbles</figcaption></figure></div>
+<section class="pf-end"><h2>Love something here?<br><em>Send me your date.</em></h2><a class="disc" href="index.html#contact">Enquire for a quote ↳</a></section>
+</main>
+<div class="lb" role="dialog" aria-modal="true" aria-label="Photo"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><figure><img alt=""><figcaption class="cap"></figcaption></figure><button class="nx" aria-label="Next">›</button></div>
+<script>
+const tabs=[...document.querySelectorAll('.tabs button')],figs=[...document.querySelectorAll('.wall figure')];
+tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>x.classList.toggle('on',x===t));figs.forEach(f=>f.hidden=!(t.dataset.f==='all'||f.dataset.c===t.dataset.f))});
+const lb=document.querySelector('.lb'),li=lb.querySelector('img'),lc=lb.querySelector('figcaption');let cur=0;
+const vis=()=>figs.filter(f=>!f.hidden);
+function show(i){const v=vis();cur=(i+v.length)%v.length;const f=v[cur],im=f.querySelector('img');li.src=im.src;li.alt=im.alt;lc.textContent=f.querySelector('figcaption').textContent;lb.classList.add('on');document.body.style.overflow='hidden'}
+function hide(){lb.classList.remove('on');document.body.style.overflow=''}
+figs.forEach(f=>f.querySelector('.open').onclick=()=>show(vis().indexOf(f)));
+lb.querySelector('.x').onclick=hide;lb.querySelector('.pv').onclick=()=>show(cur-1);lb.querySelector('.nx').onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target===lb)hide()};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+</script>
+<footer>
+  <img src="logo/logo-reversed.svg" alt="Balloon Fanatic Sydney" loading="lazy">
+  <div class="cap"><a href="https://www.instagram.com/balloonfanaticsydney/">@balloonfanaticsydney</a><a href="https://www.skool.com/balloon-entrepreneurs-5252">Balloon Boss Mums on Skool</a><span>Sydney, Australia</span><span>© 2026</span></div>
+</footer>
+</body>
+</html>
