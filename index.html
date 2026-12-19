@@ -456,14 +456,14 @@ html,body{overflow-x:clip}
 <section class="join" id="join" aria-label="Join my list">
   <span class="cap">The Balloon Fanatic list</span>
   <h2>10% off your <em>first order.</em></h2>
-  <p>Join my list for new designs and first pick of my dates. Your 10% off code comes straight to your inbox.</p>
+  <p>Join my list to get my promotional discounts, new designs and first pick of my dates. Your 10% off code comes straight to your inbox.</p>
   <form id="joinform" novalidate>
     <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
     <input type="text" name="fields[name]" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name">
     <input type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required aria-label="Your email">
-    <button type="submit">Send my 10% off</button>
+    <button type="submit">Join &amp; get 10% off</button>
   </form>
-  <p class="small">No spam, just balloons. Unsubscribe any time.</p>
+  <p class="small">Discounts and promotions are for list members only. No spam, just balloons.</p>
   <p class="msg" id="joinmsg" role="status" hidden></p>
 </section>
 
@@ -491,7 +491,7 @@ var b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
 var d=new FormData();d.append('fields[email]',em.value.trim());var n=f.querySelector('[name="fields[name]"]').value.trim();if(n)d.append('fields[name]',n);d.append('ml-submit','1');d.append('anticsrf','true');
 fetch('https://assets.mailerlite.com/jsonp/2802195/forms/207279586585609911/subscribe',{method:'POST',body:d}).then(function(r){return r.json();}).then(function(j){
 if(j&&j.success){f.hidden=true;f.nextElementSibling.hidden=true;m.hidden=false;m.textContent='You’re on the list! Check your inbox for your 10% off code.';}
-else{throw 0;}}).catch(function(){b.disabled=false;b.textContent='Send my 10% off';m.hidden=false;m.textContent='Sorry, that didn’t go through. Please try again, or message me on Instagram.';});});})();
+else{throw 0;}}).catch(function(){b.disabled=false;b.textContent='Join & get 10% off';m.hidden=false;m.textContent='Sorry, that didn’t go through. Please try again, or message me on Instagram.';});});})();
 </script>
 </body>
 </html>
