@@ -321,6 +321,19 @@ html,body{overflow-x:clip}
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+.join{background:var(--butter);color:var(--red);padding:clamp(90px,10vw,150px) var(--m);text-align:center}
+.join h2{font-size:clamp(40px,5vw,76px);line-height:1.02;margin:20px 0}
+.join h2 em{font-style:italic}
+.join p{color:var(--ink);max-width:30em;margin:0 auto}
+.join form{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:760px;margin:44px auto 0}
+.join input{flex:1 1 220px;font:400 16px/1.2 'Jost',sans-serif;color:var(--ink);background:#fff;border:1px solid var(--red);border-radius:0;padding:16px 18px}
+.join input:focus{outline:2px solid var(--sky);outline-offset:2px}
+.join button{flex:0 0 auto;font:500 12px/1 'Jost',sans-serif;letter-spacing:.22em;text-transform:uppercase;background:var(--red);color:var(--butter);border:0;border-radius:0;padding:18px 30px;cursor:pointer}
+.join button:disabled{opacity:.6;cursor:default}
+.join .hp{position:absolute;left:-9999px}
+.join .small{font-size:13px;margin-top:18px;color:var(--ink)}
+.join .msg{font:italic 400 24px/1.4 'Bodoni Moda',serif;margin-top:36px}
+@media (max-width:600px){.join{text-align:left}.join p{margin:0}.join form{justify-content:flex-start}.join button{width:100%}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -440,6 +453,20 @@ html,body{overflow-x:clip}
   <div class="go"><a class="disc" href="#contact">Send me your date ↳</a></div>
 </section>
 
+<section class="join" id="join" aria-label="Join my list">
+  <span class="cap">The Balloon Fanatic list</span>
+  <h2>10% off your <em>first order.</em></h2>
+  <p>Join my list for new designs and first pick of my dates. Your 10% off code comes straight to your inbox.</p>
+  <form id="joinform" novalidate>
+    <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    <input type="text" name="fields[name]" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name">
+    <input type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required aria-label="Your email">
+    <button type="submit">Send my 10% off</button>
+  </form>
+  <p class="small">No spam, just balloons. Unsubscribe any time.</p>
+  <p class="msg" id="joinmsg" role="status" hidden></p>
+</section>
+
 <section class="sec contact" id="contact">
   <h2>Send me your date.</h2>
   <p>Tell me the occasion, your suburb and your colours, and I’ll send you a quote.</p>
@@ -454,6 +481,17 @@ html,body{overflow-x:clip}
 if(!('IntersectionObserver' in window)){return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -4% 0px'});
 els.forEach(function(el){el.classList.add('rv');io.observe(el);});})();
+</script>
+<script>
+(function(){var f=document.getElementById('joinform'),m=document.getElementById('joinmsg');if(!f)return;
+f.addEventListener('submit',function(e){e.preventDefault();
+var em=f.querySelector('[type=email]');if(f.website.value){return;}
+if(!em.value||!em.checkValidity()){m.hidden=false;m.textContent='Please check your email address.';em.focus();return;}
+var b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
+var d=new FormData();d.append('fields[email]',em.value.trim());var n=f.querySelector('[name="fields[name]"]').value.trim();if(n)d.append('fields[name]',n);d.append('ml-submit','1');d.append('anticsrf','true');
+fetch('https://assets.mailerlite.com/jsonp/2802195/forms/207279586585609911/subscribe',{method:'POST',body:d}).then(function(r){return r.json();}).then(function(j){
+if(j&&j.success){f.hidden=true;f.nextElementSibling.hidden=true;m.hidden=false;m.textContent='You’re on the list! Check your inbox for your 10% off code.';}
+else{throw 0;}}).catch(function(){b.disabled=false;b.textContent='Send my 10% off';m.hidden=false;m.textContent='Sorry, that didn’t go through. Please try again, or message me on Instagram.';});});})();
 </script>
 </body>
 </html>
